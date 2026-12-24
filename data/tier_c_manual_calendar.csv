@@ -1,0 +1,17 @@
+Resource,Category,Language,Priority,Update frequency,Type,Status,Ingestion_Tier,has_rss,Website,RSS / Atom feed,Notes
+Microsoft Ignite,Events & reports,EN,High,Annual,Conference,To follow,Tier C (Manual/Calendar),FALSE,https://ignite.microsoft.com/,No feed - visit / subscribe,Usually November
+Microsoft Secure,Events & reports,EN,High,Annual,Digital event,To follow,Tier C (Manual/Calendar),FALSE,https://www.microsoft.com/security/business/microsoft-secure,No feed - visit / subscribe,
+Microsoft Digital Defense Report,Microsoft ecosystem,EN,High,Annual,Annual report,To follow,Tier C (Manual/Calendar),FALSE,https://www.microsoft.com/security/business/microsoft-digital-defense-report,No feed - visit / subscribe,Market-level talking points
+BSides Bangalore / Nullcon / c0c0n,Events & reports,EN,Medium,Annual,Conference,To follow,Tier C (Manual/Calendar),FALSE,https://nullcon.net/,No feed - visit / subscribe,India events
+BlueHat (MSRC),Events & reports,EN,Medium,Annual,Conference,To follow,Tier C (Manual/Calendar),FALSE,https://www.bluehat.ms/,No feed - visit / subscribe,
+IBM Cost of a Data Breach,Events & reports,EN,Medium,Annual,Annual report,To follow,Tier C (Manual/Calendar),FALSE,https://www.ibm.com/reports/data-breach,No feed - visit / subscribe,
+Verizon DBIR,Events & reports,EN,Medium,Annual,Annual report,To follow,Tier C (Manual/Calendar),FALSE,https://www.verizon.com/business/resources/reports/dbir/,No feed - visit / subscribe,
+ENISA Threat Landscape,Government & standards,EN,Medium,Annual,Annual report,To follow,Tier C (Manual/Calendar),FALSE,https://www.enisa.europa.eu/,No feed - visit / subscribe,NIS2 / DORA context
+NIST CSF 2.0 / AI RMF,Government & standards,EN,Medium,Annual,Framework,To follow,Tier C (Manual/Calendar),FALSE,https://www.nist.gov/cyberframework,No feed - visit / subscribe,
+CIS Controls & Benchmarks,Government & standards,EN,Low,Annual,Framework,To follow,Tier C (Manual/Calendar),FALSE,https://www.cisecurity.org/controls,No feed - visit / subscribe,
+CESIN,Community & forums,FR,High,Annual,Association,To follow,Tier C (Manual/Calendar),FALSE,https://www.cesin.fr/,No feed - visit / subscribe,Annual barometer
+"Forum InCyber (FIC, Lille)",Events & reports,FR,High,Annual,Conference,To follow,Tier C (Manual/Calendar),FALSE,https://forum.incyber.org/,No feed - visit / subscribe,
+Les Assises de la Cybersecurite (Monaco),Events & reports,FR,Medium,Annual,Conference,To follow,Tier C (Manual/Calendar),FALSE,https://www.les-assises.fr/,No feed - visit / subscribe,
+Cybermoi/s (October),Events & reports,FR,Low,Annual,Campaign,To follow,Tier C (Manual/Calendar),FALSE,https://www.cybermalveillance.gouv.fr/,No feed - visit / subscribe,Awareness month
+Hexacon (Paris),Events & reports,FR,Low,Annual,Conference,To follow,Tier C (Manual/Calendar),FALSE,https://www.hexacon.fr/,No feed - visit / subscribe,
+SSTIC (Rennes),Events & reports,FR,Low,Annual,Conference,To follow,Tier C (Manual/Calendar),FALSE,https://www.sstic.org/,No feed - visit / subscribe,Highly technical

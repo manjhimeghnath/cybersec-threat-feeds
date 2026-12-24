@@ -1,0 +1,1406 @@
+{
+  "updated_at": "2026-12-24T19:36:46.969335+00:00",
+  "count": 140,
+  "items": [
+    {
+      "source": "CISA Cybersecurity Advisories",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "published": "Wed, 23 Dec 26 12:00:00 +0000",
+      "summary": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\">\n<p>CISA has added four new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\" target=\"_blank\"><u>Known Exploited Vulnerabi"
+    },
+    {
+      "source": "CISA Cybersecurity Advisories",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "published": "Tue, 22 Dec 26 12:00:00 +0000",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added two new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<"
+    },
+    {
+      "source": "CISA Cybersecurity Advisories",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "published": "Fri, 18 Dec 26 12:00:00 +0000",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added 10 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<l"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "published": "Wed, 23 Dec 2026 22:22:29 +0000",
+      "summary": "<p>AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/23/behind"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "published": "Wed, 23 Dec 2026 03:35:12 +0000",
+      "summary": "<p>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integrat"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "published": "Wed, 23 Dec 2026 02:43:08 +0000",
+      "summary": "<p>CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-pa"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "published": "Thu, 24 Dec 2026 08:02:50 -0500",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "published": "Wed, 23 Dec 2026 08:24:03 GMT",
+      "summary": "Wireshark has a new feature: process metadata capture.\r"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33652",
+      "published": "Wed, 23 Dec 2026 02:00:02 GMT",
+      "summary": ""
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "published": "Tue, 22 Dec 2026 06:48:16 GMT",
+      "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[1]. The cutoff was first announ"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "published": "Thu, 24 Dec 2026 21:32:30 +0530",
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.\n\nThe software company said it has been made aware of \"complex AI-generated multi-step attacks\" t"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "published": "Thu, 24 Dec 2026 19:39:37 +0530",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.\n\nGuardio Labs, which shared its findings with T"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "published": "Thu, 24 Dec 2026 19:36:20 +0530",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get "
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "[Launched] Generally Available: Vector data type support in mssql-python",
+      "url": "https://azure.microsoft.com/updates?id=583697",
+      "published": "Mon, 21 Dec 2026 17:59:04 Z",
+      "summary": "mssql-python 1.20.0 adds native support for the SQL Server\nvector data type, including float32 and float16 vectors, bulk copy, and Arrow.\nPython applications can read and write embeddings natively instead of as JSON\nstrings, giving them the foundation for"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
+      "url": "https://azure.microsoft.com/updates?id=583702",
+      "published": "Mon, 21 Dec 2026 17:58:24 Z",
+      "summary": "The tedious driver for Node.js now supports the SQL Server\nvector data type. Applications can send vector parameters and read vector\ncolumns natively, giving Node.js and TypeScript libraries the foundation to\nsupport vector search on Azure SQL Database an"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+      "url": "https://azure.microsoft.com/updates?id=583590",
+      "published": "Fri, 18 Dec 2026 18:22:05 Z",
+      "summary": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers can"
+    },
+    {
+      "source": "CyberScoop",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "published": "Thu, 24 Dec 2026 18:55:23 +0000",
+      "summary": "<p>Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.</p>\n<p>The post <a href=\"https://cyberscoop.com/exposed-server"
+    },
+    {
+      "source": "CyberScoop",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+      "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+      "published": "Thu, 24 Dec 2026 17:36:29 +0000",
+      "summary": "<p>The long-awaited document was signed off by Secretary of Defense Pete Hegseth.</p>\n<p>The post <a href=\"https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/\">Pentagon unveils new cyber strategy that highlights AI threats and opportunities</a> app"
+    },
+    {
+      "source": "CyberScoop",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+      "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+      "published": "Thu, 24 Dec 2026 14:56:44 +0000",
+      "summary": "<p>The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.</p>\n<p>The post <a href=\"https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/\">Trump’s AI task force tells agencies t"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "published": "Thu, 24 Dec 2026 14:30:00 GMT",
+      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do."
+    },
+    {
+      "source": "Dark Reading",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "published": "Thu, 24 Dec 2026 14:00:33 GMT",
+      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate."
+    },
+    {
+      "source": "Dark Reading",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "published": "Wed, 23 Dec 2026 22:51:14 GMT",
+      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "published": "Thu, 24 Dec 2026 12:34:14 +0000",
+      "summary": "<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p>\n<p>The post <a href=\"https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/\">CISA Orders Urgent Fixes for Two Quantum CatDV Ze"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "published": "Thu, 24 Dec 2026 12:25:47 +0000",
+      "summary": "<p>The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.</p>\n<p>The post <a href=\"https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/\">Three Movable Type Vulnerabilities Exploited in Attacks</a> appeared fir"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "published": "Thu, 24 Dec 2026 12:19:04 +0000",
+      "summary": "<p>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.</p>\n<p>The post <a href=\"https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/\">ScyllaDB Cloud Breach Exposes "
+    },
+    {
+      "source": "The Record (Recorded Future News)",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "published": "Thu, 24 Dec 2026 15:00:00 GMT",
+      "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states."
+    },
+    {
+      "source": "The Record (Recorded Future News)",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "published": "Thu, 24 Dec 2026 09:30:00 GMT",
+      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government."
+    },
+    {
+      "source": "The Record (Recorded Future News)",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "published": "Wed, 23 Dec 2026 21:25:00 GMT",
+      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit."
+    },
+    {
+      "source": "CERT-FR - Alertes",
+      "category": "Institutions (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "Vulnérabilité dans Apple Mac OS X (24 juillet 2015)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/",
+      "published": "Fri, 24 Jul 2015 00:00:00 +0000",
+      "summary": "Une vulnérabilité a été découverte dans Apple Mac OS X. Elle permet à un attaquant de provoquer une élévation de privilèges."
+    },
+    {
+      "source": "CERT-FR - Alertes",
+      "category": "Institutions (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-001/",
+      "published": "Thu, 09 Jan 2025 00:00:00 +0000",
+      "summary": "Une vulnérabilité jour-zéro de type débordement de pile a été découverte dans Ivanti Connect Secure (ICS), Policy Secure (IPS), Neurons for Zero Trust Access (ZTA) gateways. Cette vulnérabilité, d'identifiant CVE-2025-0282, permet à un attaquant non authentifié de provoquer une e"
+    },
+    {
+      "source": "CERT-FR - Alertes",
+      "category": "Institutions (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "[MàJ] Vulnérabilité dans les produits Fortinet (14 janvier 2025)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-002/",
+      "published": "Tue, 14 Jan 2025 00:00:00 +0000",
+      "summary": "\\[Mise à jour du 28 janvier 2025\\] Une preuve de concept permettant l'exploitation de cette vulnérabilité est disponible publiquement. Le 14 janvier 2025, Fortinet a publié un avis de sécurité concernant la vulnérabilité critique CVE-2024-55591 affectant FortiOS et FortiProxy. El"
+    },
+    {
+      "source": "CERT-FR - Avis",
+      "category": "Institutions (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
+      "published": "Thu, 19 Nov 2026 00:00:00 +0000",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données."
+    },
+    {
+      "source": "CERT-FR - Avis",
+      "category": "Institutions (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+      "published": "Wed, 25 Nov 2026 00:00:00 +0000",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+    },
+    {
+      "source": "CERT-FR - Avis",
+      "category": "Institutions (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "published": "Wed, 09 Dec 2026 00:00:00 +0000",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi)."
+    },
+    {
+      "source": "LeMagIT",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+      "url": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+      "published": "Thu, 24 Dec 2026 11:20:00 GMT",
+      "summary": "<p>Analytique, Lakehouse, entraînement, inférence, etc. Au-dessus de sa plateforme de stockage, VAST Data multiplie les options. Et voilà maintenant qu’arrive DataEnclave. Cette solution est présentée comme un moyen de protéger à la fois les données entreprises et les modèles pro"
+    },
+    {
+      "source": "LeMagIT",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+      "url": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+      "published": "Thu, 24 Dec 2026 10:09:00 GMT",
+      "summary": "<p>Une certification non pas pour mesurer la sobriété énergétique d'une IA, mais pour ce qu'elle apporte à la société. L'agence Lucie, spécialisée dans la labellisation de la responsabilité sociétale des entreprises (RSE), prépare une certification « IA soutenable ». Celle-ci, qu"
+    },
+    {
+      "source": "LeMagIT",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
+      "url": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
+      "published": "Thu, 24 Dec 2026 06:33:00 GMT",
+      "summary": "<p>Au premier semestre de 2026, le scénario d’une «&nbsp;<a href=\"https://www.lemagit.fr/tribune/SaaSpocalypse-le-SaaS-est-il-mort-Bien-sur-que-non\">SaaSpocalypse</a>&nbsp;» inquiétait les éditeurs français. Dans le monde, ce scénario a secoué la valorisation d’éditeurs comme <a "
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "Human Coders News #792 · 10 news partagées par la communauté",
+      "url": "https://news.humancoders.com/newsletter/792",
+      "published": "Thu, 24 Dec 2026 12:00:49 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/lmjedk/human_coders_news_792_10_news_partag_es_par\">Comments</a></p>"
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "Requête PostgreSQL lente malgré un index : l'index couvrant",
+      "url": "https://blog.nicolasgros.com/requete-postgresql-lente-index-couvrant",
+      "published": "Wed, 23 Dec 2026 09:46:48 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/l25amm/requ_te_postgresql_lente_malgr_un_index\">Comments</a></p>"
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "Play Integrity et GrapheneOS : pourquoi des applis le refusent",
+      "url": "https://maelgangloff.fr/blog/fr/google-play-integrity-grapheneos/",
+      "published": "Mon, 21 Dec 2026 13:03:26 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/9edfem/play_integrity_et_grapheneos_pourquoi\">Comments</a></p>"
+    },
+    {
+      "source": "Le Monde Informatique",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+      "published": "Thu, 24 Dec 2026 18:19:58 GMT",
+      "summary": "Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel. Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État. Ni la DGFiP ni l'ANTAI n'ont confirmé la fuite."
+    },
+    {
+      "source": "Le Monde Informatique",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+      "published": "Thu, 24 Dec 2026 15:21:41 GMT",
+      "summary": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution. En décembre, deux autres entités du groupe, BGL BNP Paribas au Luxembourg et Floa en France, ont également été touchées par des incidents."
+    },
+    {
+      "source": "Le Monde Informatique",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+      "published": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal configurés révèlent comment les agents se répar"
+    },
+    {
+      "source": "Next (next.ink)",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "Next vous souhaite un joyeux réveillon de Noël !",
+      "url": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
+      "published": "Thu, 24 Dec 2026 16:17:00 +0000",
+      "summary": "L’ensemble de l’équipe vous souhaite de passer un excellent réveillon de Noël avec vos proches. C’est la dernière ligne droite avant de passer en 2027. On vous épargne le traditionnel chapelet sur l’année chargée, les défis à venir… Profitez du moment présent, avec amis et famill"
+    },
+    {
+      "source": "Next (next.ink)",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
+      "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+      "published": "Thu, 24 Dec 2026 15:06:29 +0000",
+      "summary": "Le bon vieux billet de banque garde quelques avantages, à commencer par celui de ne pas avoir besoin d’être connecté à internet pour régler des achats. Face à la multiplication des cyberattaques, les autorités au Canada et en Europe rappellent les vertus de l’argent liquide. Les "
+    },
+    {
+      "source": "Next (next.ink)",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
+      "url": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
+      "published": "Thu, 24 Dec 2026 14:15:16 +0000",
+      "summary": "Quantifier un modèle réduit de manière importante l’espace occupé en mémoire et permet de tourner sur des cartes plus petites. Diviser la taille des poids par deux, quatre voire quasiment 10 a-t-elle une incidence forte sur les performances ? Qu’en est-il de la vitesse de générat"
+    },
+    {
+      "source": "Silicon.fr",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "5 questions pratiques que l’IA a posées en 2026",
+      "url": "https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265",
+      "published": "Fri, 18 Dec 2026 17:58:16 +0000",
+      "summary": "<p>À partir de son traitement du sujet en 2026, Slicon.fr recontextualise 5 axes de questionnement sur l'IA.</p>\n<p>The post <a href=\"https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265\">5 questions pratiques que l’IA a posées en 2026</a> appeared first on <a h"
+    },
+    {
+      "source": "Silicon.fr",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "10 articles à lire pour préparer 2027",
+      "url": "https://www.silicon.fr/business-1367/10-articles-a-lire-pour-preparer-2027-231248",
+      "published": "Fri, 18 Dec 2026 15:13:32 +0000",
+      "summary": "<p>Silicon fait une pause hivernale et vous souhaite de joyeuses fêtes. Pour passer une fin d’année studieuse, la rédaction vous propose une sélection de 10 articles sur quelques faits marquants de l'année écoulée qui permettent de se projeter en 2027.</p>\n<p>The post <a href=\"ht"
+    },
+    {
+      "source": "Silicon.fr",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "Red Hat offre un diagnostic de préparation post-quantique à ses clients",
+      "url": "https://www.silicon.fr/business-1367/red-hat-offre-un-diagnostic-gratuit-de-preparation-post-231270",
+      "published": "Fri, 18 Dec 2026 15:12:50 +0000",
+      "summary": "<p>Red Hat propose gratuitement à ses clients d'évaluer leur préparation à la cryptographie post-quantique. Le diagnostic se limite toutefois à ses propres produits.</p>\n<p>The post <a href=\"https://www.silicon.fr/business-1367/red-hat-offre-un-diagnostic-gratuit-de-preparation-p"
+    },
+    {
+      "source": "UnderNews",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "Fraude au prélèvement SEPA en France : 0,0014 % sur le papier, des failles structurelles bien réelles",
+      "url": "https://www.undernews.fr/banque-cartes-bancaires/fraude-au-prelevement-sepa-en-france-00014-sur-le-papier-des-failles-structurelles-bien-reelles.html",
+      "published": "Wed, 23 Dec 2026 15:01:34 +0000",
+      "summary": "<p>En France, le prélèvement SEPA représente un pilier discret de la vie courante : 5,04 milliards d’opérations pour 2 300 milliards d’euros en 2025, soit 73,0 prélèvements par habitant et 14,7 % des paiements scripturaux selon la Banque centrale européenne (BCE). C’est le troisi"
+    },
+    {
+      "source": "UnderNews",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "1,72 million de données volées liées à Amazon, eBay et AliExpress, selon FortiGuard Labs",
+      "url": "https://www.undernews.fr/reseau-securite/172-million-de-donnees-volees-liees-a-amazon-ebay-et-aliexpress-selon-fortiguard-labs.html",
+      "published": "Tue, 22 Dec 2026 13:34:26 +0000",
+      "summary": "<p>Fausses notifications de livraison, boutiques frauduleuses et vol de données : les risques des achats en ligne à Noël. Un nouveau rapport de FortiGuard Labs révèle l’existence de plus de 1,72 million d’enregistrements de données volées liés à de grandes plateformes de commerce"
+    },
+    {
+      "source": "UnderNews",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "Kaspersky découvre des attaques ciblant l’iPhone via Coruna et DarkSword pour dérober des cryptomonnaies et pirater des comptes Instagram et Telegram",
+      "url": "https://www.undernews.fr/alertes-securite/kaspersky-decouvre-des-attaques-ciblant-liphone-via-coruna-et-darksword-pour-derober-des-cryptomonnaies-et-pirater-des-comptes-instagram-et-telegram.html",
+      "published": "Tue, 22 Dec 2026 11:24:56 +0000",
+      "summary": "<p>L’équipe de recherche et d’analyse mondiale de Kaspersky (GReAT) révèle une campagne malveillante visant les portefeuilles de cryptomonnaies et les données personnelles des utilisateurs d’iPhone. En s’appuyant sur les kits d’exploitation Coruna et DarkSword, les attaquants son"
+    },
+    {
+      "source": "Entra.News (Merill Fernando)",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Entra 🆔 News #180 → This week in Microsoft Entra",
+      "url": "https://entra.news/p/entra-news-180-this-week-in-microsoft",
+      "published": "Sun, 20 Dec 2026 23:02:51 GMT",
+      "summary": "👋 Hi, Merill and Joshua here with this week’s roundup of the latest news on Microsoft Entra from around the globe 🌍."
+    },
+    {
+      "source": "Entra.News (Merill Fernando)",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Everything You Wanted to Know About Microsoft Entra Dynamic Permissions",
+      "url": "https://entra.news/p/everything-you-wanted-to-know-about",
+      "published": "Mon, 14 Dec 2026 12:06:46 GMT",
+      "summary": "Listen now (34 mins) | If I ask an AI agent for last quarter’s sales figures, why should it still have access to the data tomorrow?"
+    },
+    {
+      "source": "Entra.News (Merill Fernando)",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Entra 🆔 News #179 → This week in Microsoft Entra",
+      "url": "https://entra.news/p/entra-news-179-this-week-in-microsoft",
+      "published": "Sun, 13 Dec 2026 07:44:59 GMT",
+      "summary": "👋 Hi, Merill and Joshua here with this week’s roundup of the latest news on Microsoft Entra from around the globe 🌍."
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Microsoft Defender: From 30 to 90 Days of Included Data Retention with ISOC",
+      "url": "https://jeffreyappel.nl/microsoft-defender-from-30-to-90-days-of-included-data-retention-with-isoc/",
+      "published": "Mon, 30 Nov 2026 19:57:36 +0000",
+      "summary": "<p>Microsoft has quietly made one of the most useful changes to Defender XDR in a long time: 90 days of Advanced Hunting data retention, included in your existing eligible license. TL;DR: Microsoft is extending included Defender XDR data retention from...</p>\n<p>Het bericht <a hr"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Defender Monthly News – November 2026",
+      "url": "https://jeffreyappel.nl/defender-monthly-news-november-2026/",
+      "published": "Wed, 25 Nov 2026 12:14:34 +0000",
+      "summary": "<p>Ignite 2026 just changed where your SOC lives. Sentinel customers can now opt in to ISOC in Microsoft Defender. Microsoft Perception is generally available, with AI agents that triage, investigate and write detections for you. And Sentinel in the Azure...</p>\n<p>Het bericht <a"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "CIS Benchmark Auditing in Microsoft Intune Explained",
+      "url": "https://jeffreyappel.nl/cis-benchmark-auditing-in-microsoft-intune-explained/",
+      "published": "Tue, 24 Nov 2026 11:13:51 +0000",
+      "summary": "<p>Intune shows a policy as applied. But does the device actually meet the CIS benchmark? Until now, Intune couldn’t answer that question on its own. That changes with the CIS Microsoft Intune for Windows 11 Benchmark (Audit Only) baseline. It...</p>\n<p>Het bericht <a href=\"https"
+    },
+    {
+      "source": "Tech Community - Defender XDR",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Best practices: Hunt for data loss prevention behaviors in Microsoft Defender",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838",
+      "published": "Mon, 21 Dec 2026 17:00:00 GMT",
+      "summary": "<h5><strong>Co-author: Michal Ling</strong></h5>\n<p>Security teams receive an abundance of signals. Triaging those signals to understand which activity requires immediate attention, which provides useful context, and where analysts should focus first is the challenge.</p>\n<p>DLP "
+    },
+    {
+      "source": "Tech Community - Defender XDR",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399",
+      "published": "Tue, 22 Dec 2026 02:08:20 GMT",
+      "summary": "<p>Agentic offensive frameworks (AOFs) are changing the speed and scale at which cyberattacks unfold. These frameworks use AI agents to autonomously identify vulnerabilities, exploit systems, steal credentials, and move laterally across environments, executing attack stages in mi"
+    },
+    {
+      "source": "Tech Community - Defender XDR",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Ignite 2026: What’s new in endpoint security",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/ignite-2026-what-s-new-in-endpoint-security/ba-p/4573835",
+      "published": "Thu, 17 Dec 2026 20:11:37 GMT",
+      "summary": "<p>As more work happens in the browser, the browser has become a prime target for attackers. A fake CAPTCHA or a convincing error message persuades users to take an action that seems harmless, like running a command or approving a request. In these attacks, the user unknowingly c"
+    },
+    {
+      "source": "Tech Community - Microsoft Sentinel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Expanding Microsoft Sentinel CCF Support to Azure Government (Public Preview)",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/expanding-microsoft-sentinel-ccf-support-to-azure-government/ba-p/4580104",
+      "published": "Wed, 16 Dec 2026 18:00:00 GMT",
+      "summary": "<p><span>Microsoft Sentinel continues to expand its data integration capabilities to help organizations access the security solutions and telemetry they need across their environments. For government and public-sector organizations, that means making more of the Microsoft Sentine"
+    },
+    {
+      "source": "Tech Community - Microsoft Sentinel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+      "published": "Mon, 14 Dec 2026 22:16:01 GMT",
+      "summary": "<p><span class=\"lia-text-color-21\">Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every tim"
+    },
+    {
+      "source": "Tech Community - Microsoft Sentinel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Ignite 2026: What's new in Microsoft Sentinel",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/ignite-2026-what-s-new-in-microsoft-sentinel/ba-p/4571174",
+      "published": "Tue, 17 Nov 2026 18:15:00 GMT",
+      "summary": "<h5><strong>Co-author: Vivek Kokkengada</strong></h5>\n<p>Microsoft Ignite 2026 is here, and we're excited to share what's new in Microsoft Sentinel. We’re making it easier for security teams to unify operations, connect and use more security data, and accelerate detection and res"
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "High",
+      "title": "Pour one out for our incident response friends",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "published": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane."
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "High",
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+      "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience."
+    },
+    {
+      "source": "Cisco Talos",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "High",
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "published": "Fri, 11 Dec 2026 01:30:30 GMT",
+      "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS."
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "High",
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "published": "Wed, 23 Dec 2026 23:00:36 +0000",
+      "summary": "<p>Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. </p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/2026-insights-wrapped/\">2026 Wrapped: Unit 42 Insights Edition</a> appeared first on <a href=\"https://u"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "High",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "published": "Tue, 22 Dec 2026 23:00:48 +0000",
+      "summary": "<p>Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/\">A Valid Signature in the Wrong Zone: DN"
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "High",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "published": "Mon, 21 Dec 2026 22:15:05 +0000",
+      "summary": "<p>We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/\">Breaking the Agentic Attac"
+    },
+    {
+      "source": "Azure-Sentinel GitHub repo",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Merge pull request #16028 from gunjanmj/qcrypton-azure-gov-cloud",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/930df48470584d6400b46e63734f06ed34ae4021",
+      "published": "2026-12-24T13:26:39Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #16028 from gunjanmj/qcrypton-azure-gov-cloud\n\nAdd Azure Government cloud endpoint guidance for QCrypton solutions</pre>"
+    },
+    {
+      "source": "Azure-Sentinel GitHub repo",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Merge pull request #15932 from keyoke/users/gaemslie/dynatrace-remove…",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/03398e373e4c418643ea0626493443017d4011ae",
+      "published": "2026-12-24T13:26:07Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #15932 from keyoke/users/gaemslie/dynatrace-remove-deprecated\n\nDynatrace: Remove legacy V1 connectors and deprecated playbook (3.0.5)</pre>"
+    },
+    {
+      "source": "Azure-Sentinel GitHub repo",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Merge pull request #16054 from EnisAksu/cybereinforce-3.2.0",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/828b3d9288baf165d211b9d0518b93369cc24a32",
+      "published": "2026-12-24T11:50:53Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #16054 from EnisAksu/cybereinforce-3.2.0\n\nCybereinforce solution 3.2.0: AI Security analytics rules</pre>"
+    },
+    {
+      "source": "Tech Community - Defender for Cloud",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Cloud Security Billing, Simplified: Introducing the Defender Workload Unit",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/cloud-security-billing-simplified-introducing-the-defender/ba-p/4559743",
+      "published": "Tue, 20 Oct 2026 19:02:27 GMT",
+      "summary": "<p>That's the thinking behind an upcoming improvement to Microsoft Defender for Cloud: the <strong>Defender Workload Unit</strong>, or DWU. It's a new billing model and product experience that translates workload-specific usage into a common billing unit, with one unit price and "
+    },
+    {
+      "source": "Tech Community - Defender for Cloud",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Microsoft Defender for Cloud Customer Newsletter",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/microsoft-defender-for-cloud-customer-newsletter/ba-p/4543596",
+      "published": "Mon, 03 Aug 2026 18:50:45 GMT",
+      "summary": "<p>*This will be the last monthly MDC newsletter. To keep up with the latest, please visit: <u><a href=\"https://aka.ms/MDCNewsJust\" target=\"_blank\">What's new in MDC</a><br /></u></p>\n<h1>What's new in Defender for Cloud?</h1>\n<p>Multiple container security features are now Gener"
+    },
+    {
+      "source": "Tech Community - Defender for Cloud",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Built to Protect: The Architecture Behind Codename MDASH",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/built-to-protect-the-architecture-behind-codename-mdash/ba-p/4541662",
+      "published": "Thu, 30 Jul 2026 18:45:00 GMT",
+      "summary": "<p><strong>Information Table</strong></p>\n<div class=\"styles_lia-table-wrapper__h6Xo9 styles_table-responsive__MW0lN\"><table border=\"1\" style=\"width: 98.6111%; border-width: 1px;\"><tbody><tr><td>\n<p><strong>Defender <br />Foundations</strong></p>\n</td><td>\n<p><strong>Regional<br "
+    },
+    {
+      "source": "Krebs on Security",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "published": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Net"
+    },
+    {
+      "source": "Krebs on Security",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "published": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusio"
+    },
+    {
+      "source": "Krebs on Security",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "published": "Fri, 11 Dec 2026 13:07:34 +0000",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currentl"
+    },
+    {
+      "source": "Check Point Research",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "21st December– Threat Intelligence Report",
+      "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+      "published": "Mon, 21 Dec 2026 17:23:50 +0000",
+      "summary": "<p>For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 s"
+    },
+    {
+      "source": "Check Point Research",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "14th December– Threat Intelligence Report",
+      "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
+      "published": "Mon, 14 Dec 2026 15:52:09 +0000",
+      "summary": "<p>For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, promp"
+    },
+    {
+      "source": "Check Point Research",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+      "url": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
+      "published": "Thu, 10 Dec 2026 15:38:28 +0000",
+      "summary": "<p>As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when every agent is authenticated and auth"
+    },
+    {
+      "source": "CrowdStrike Blog",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "ARTEX Has Called In Your Access Debt",
+      "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+      "published": "Dec 23, 2026 00:00:00-0500",
+      "summary": ""
+    },
+    {
+      "source": "CrowdStrike Blog",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+      "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+      "published": "Dec 18, 2026 00:00:00-0600",
+      "summary": ""
+    },
+    {
+      "source": "CrowdStrike Blog",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+      "published": "Dec 15, 2026 00:00:00-0600",
+      "summary": ""
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "What is attack surface management (ASM)?",
+      "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
+      "published": "Tue, 22 Dec 2026 09:51:35 +0000",
+      "summary": "Your attack surface never stands still, and neither should your defenses."
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "AI, quantum computers and your encryption: What changed and what to do now",
+      "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
+      "published": "Mon, 21 Dec 2026 15:07:49 +0000",
+      "summary": "AI models found new cracks in the math behind encryption, governments told organizations to hurry, and big tech pulled its deadlines forward. Here is what happened, how worried you should be, and what to do about it."
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
+      "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "summary": "AI lets businesses build more with less, even without technical expertise. But what happens when the ability to create technology outpaces the ability to secure it?"
+    },
+    {
+      "source": "Huntress Blog",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
+      "url": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
+      "published": "2026-12-23T14:00:00Z",
+      "summary": "Your incident response plan is written, but what happens when you actually have to use it? Learn incident response best practices and what MSPs can expect during and after an incident."
+    },
+    {
+      "source": "Huntress Blog",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
+      "url": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
+      "published": "2026-12-22T21:00:00Z",
+      "summary": "Windows Server 2028 previews add krbdsvc, a new Kerberos service account. I turned the feature on, forged a ticket, and show what to watch for."
+    },
+    {
+      "source": "Huntress Blog",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Adversary Infrastructure New Huntress ITDR Feature",
+      "url": "https://www.huntress.com/blog/itdr-adversary-infrastructure",
+      "published": "2026-12-22T18:00:00Z",
+      "summary": "Adversary Infrastructure is a new Managed ITDR feature that blocks attackers at Microsoft 365 sign-in, turning one tenant’s attack into fleet-wide protection."
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "published": "Thu, 24 Dec 2026 08:00:08 +0000",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into."
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "published": "Wed, 23 Dec 2026 10:00:34 +0000",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses."
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "How I taught a fly to detect vishing emails",
+      "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "published": "Tue, 22 Dec 2026 08:00:17 +0000",
+      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing."
+    },
+    {
+      "source": "Wiz Research",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+      "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+      "published": "Wed, 23 Dec 2026 16:46:14 GMT",
+      "summary": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines."
+    },
+    {
+      "source": "Wiz Research",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Santa’s Second List: Which AI Agents Are Naughty or Nice?",
+      "url": "https://www.wiz.io/blog/naughty-nice-list-ai-agents",
+      "published": "Wed, 23 Dec 2026 13:45:55 GMT",
+      "summary": "How Wiz keeps Santa on schedule this holiday season"
+    },
+    {
+      "source": "Wiz Research",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Defending Against a New Generation of AI-Powered Attacks",
+      "url": "https://www.wiz.io/blog/defending-against-ai-powered-attacks",
+      "published": "Thu, 17 Dec 2026 18:31:22 GMT",
+      "summary": "AI-powered attacks are moving from initial access to impact in minutes. Learn what this shift changes for defenders and the practical steps teams can take to prevent and respond to these threats with Wiz."
+    },
+    {
+      "source": "Schneier on Security",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Low",
+      "title": "Anthropic’s 222 Cryptography Research Results",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "published": "2026-12-24T12:07:46Z",
+      "summary": "<p>Without fanfare or explanation, Anthropic created a <a href=\"https://github.com/anthropics/crypto-notes/tree/main/notes\">Github repository</a> with 222 cryptography research papers. <a href=\"https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/\">Initial perusals</a>"
+    },
+    {
+      "source": "Schneier on Security",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Low",
+      "title": "Anthropic’s Offer to Fund Biology Research",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "published": "2026-12-23T12:01:00Z",
+      "summary": "<p><em>This essay was written with Barath Raghavan, and originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai\">The Guardian</a>.</em></p>\n<p>AI is coming for biology.</p>\n<p>Last week, Anthropic <a href=\"https://www.an"
+    },
+    {
+      "source": "Schneier on Security",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Low",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "published": "2026-12-21T12:02:10Z",
+      "summary": "<p>Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “<a href=\"https://muse.ai/blog/muse-interests-connector\">interests</a>“:</p>\n<blockquote><p>We are introducing Interests, an optional ne"
+    },
+    {
+      "source": "Risky Business",
+      "category": "Podcasts",
+      "language": "EN",
+      "priority": "Low",
+      "title": "How the World Got Owned: The 1990s, Part Two",
+      "url": "https://risky.biz/HTWGO03/",
+      "published": "Tue, 22 Dec 2026 05:48:15 +1100",
+      "summary": "In this special documentary episode, Patrick Gray and Amberleigh Jack take a look back at the history of hacking.\n\nAnd it turns out the 1990s was so jam-packed it couldn’t be contained to a single episode.\n\nIn this instalment, Pat and Amberleigh look back at Kevin Mitnick’s time "
+    },
+    {
+      "source": "Risky Business",
+      "category": "Podcasts",
+      "language": "EN",
+      "priority": "Low",
+      "title": "Soap Box: AI assistants are being attacked via email",
+      "url": "https://risky.biz/SOAPBOX114/",
+      "published": "Fri, 18 Dec 2026 11:39:00 +1100",
+      "summary": "In this sponsored Soap Box edition of the Risky Business podcast Patrick Gray chats with Sublime Security CEO and co-founder Josh Kamdjou about the latest email attack techniques targeting AI assistants.\n\nSo far, attacks against these AI assistants have been few and far between, "
+    },
+    {
+      "source": "Risky Business",
+      "category": "Podcasts",
+      "language": "EN",
+      "priority": "Low",
+      "title": "Risky Business #864 -- IIS had a bad week",
+      "url": "https://risky.biz/RB864/",
+      "published": "Wed, 16 Dec 2026 15:43:53 +1100",
+      "summary": "On our final weekly show for 2026 Patrick Gray and James Wilson are joined by Mark El-Khoury to talk through the week’s cybersecurity news, including:\n\n\n  IIS had a rough week\n  Using deception to trick AOFs may bear fruit\n  The Woolworths hack goes political in the stupidest pos"
+    },
+    {
+      "source": "Zero Day Initiative",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Low",
+      "title": "The Apple Security Update Review for December 2026",
+      "url": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026",
+      "published": "Wed, 16 Dec 2026 17:43:38 +0000",
+      "summary": "<p class=\"\">Welcome back to our monthly look at Apple security patches. Apple shipped a big one this cycle, with fixes spanning nearly the whole product line at once. You may have noticed the design is a bit different this month. Let me know if you like it or if further tweaks ar"
+    },
+    {
+      "source": "Zero Day Initiative",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Low",
+      "title": "The December 2026 Security Update Review",
+      "url": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review",
+      "published": "Tue, 08 Dec 2026 19:38:38 +0000",
+      "summary": "<p class=\"\"><em>Update (December 10, 2026): Microsoft has released an emergency out-of-band patch for a second actively exploited IIS vulnerability, </em><a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519\" target=\"_blank\"><strong><em>CVE-2026-105519</e"
+    },
+    {
+      "source": "Zero Day Initiative",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Low",
+      "title": "Hostile Inference: Exploiting Docker Model Runner for Container Escapes",
+      "url": "https://www.thezdi.com/blog/2026/11/17/hostile-inference-exploiting-docker-model-runner-for-container-escapes",
+      "published": "Wed, 18 Nov 2026 17:23:52 +0000",
+      "summary": "<p class=\"\">Local LLM inference is seeing adoption in default developer workflows, and the tooling that serves those models now ships inside products developers already trust. One of those is Docker Model Runner (DMR), the feature in Docker Desktop that pulls, runs, and serves mo"
+    },
+    {
+      "source": "NoLimitSecu",
+      "category": "Podcasts",
+      "language": "FR",
+      "priority": "High",
+      "title": "Intelligence Artificielle et Cryptographie",
+      "url": "https://www.nolimitsecu.fr/intelligence-artificielle-et-cryptographie/",
+      "published": "Sun, 13 Dec 2026 11:01:00 +0000",
+      "summary": "<p>Episode 562 consacré aux impacts de l’IA sur la Cryptographie  avec Frédéric de Portzamparc</p>\n<p>The post <a href=\"https://www.nolimitsecu.fr/intelligence-artificielle-et-cryptographie/\">Intelligence Artificielle et Cryptographie</a> appeared first on <a href=\"https://www.no"
+    },
+    {
+      "source": "NoLimitSecu",
+      "category": "Podcasts",
+      "language": "FR",
+      "priority": "High",
+      "title": "Réseaux Critiques",
+      "url": "https://www.nolimitsecu.fr/reseaux-critiques/",
+      "published": "Mon, 07 Dec 2026 09:03:26 +0000",
+      "summary": "<p>Episode #561 consacré aux réseaux critiques avec Arnaud COMBIER et Vincent CARDON</p>\n<p>The post <a href=\"https://www.nolimitsecu.fr/reseaux-critiques/\">Réseaux Critiques</a> appeared first on <a href=\"https://www.nolimitsecu.fr\">NoLimitSecu</a>.</p>"
+    },
+    {
+      "source": "NoLimitSecu",
+      "category": "Podcasts",
+      "language": "FR",
+      "priority": "High",
+      "title": "Triche dans les jeux vidéo",
+      "url": "https://www.nolimitsecu.fr/triche-dans-les-jeux-video/",
+      "published": "Sun, 29 Nov 2026 21:43:53 +0000",
+      "summary": "<p>Episode #560 Avec Philippe Paquet   Au programme de cet épisode : Contexte, enjeux économiques et cadre légal Enjeux cyber et financiers : Des logiciels agissant comme des rootkits au cœur d’un marché par abonnement pesant entre 3 et 8,5 milliards de dollars par an. Aspects ju"
+    },
+    {
+      "source": "Sekoia.io Blog",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "Humans in the Loop, Agents on the Wire: AI in Cyber Operations",
+      "url": "https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations",
+      "published": "Tue, 22 Dec 2026 09:00:00 GMT",
+      "summary": "Sekoia TDR on AI in cyber operations, from phishing assistant to agents running intrusions, why the AI stack is now a target, and what to expect in 2027."
+    },
+    {
+      "source": "Sekoia.io Blog",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "G7 SME Cybersecurity: Fewer Questionnaires, More Defense",
+      "url": "https://www.sekoia.com/blog/stop-sending-smes-questionnaires-help-them-defend-themselves",
+      "published": "Fri, 18 Dec 2026 15:04:00 GMT",
+      "summary": "The G7 wants large organizations to stop burying small suppliers in security questionnaires. SMEs need help detecting and containing intrusions instead."
+    },
+    {
+      "source": "Sekoia.io Blog",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "High",
+      "title": "France adopts NIS2: who controls your security operations?",
+      "url": "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations",
+      "published": "Wed, 16 Dec 2026 20:30:00 GMT",
+      "summary": "France has adopted NIS2. Beyond compliance, the directive asks whether organizations keep control of their data, evidence and security operations."
+    },
+    {
+      "source": "The DFIR Report",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "High",
+      "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+      "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+      "published": "Mon, 14 Dec 2026 14:44:06 +0000",
+      "summary": "<p>Key Takeaways The threat actor gained initial access by exploiting CVE-2025-54309 on a public-facing CrushFTP server and creating a new administrative account. SimpleHelp and AnyDesk were used for persistent remote access, while SoftPerfect Network Scanner supported internal n"
+    },
+    {
+      "source": "The DFIR Report",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "High",
+      "title": "BengalSEO Part 1: Anatomy of the Operation",
+      "url": "https://thedfirreport.com/2026/08/24/bengalseo-part-1-anatomy-of-the-operation/",
+      "published": "Mon, 24 Aug 2026 14:28:41 +0000",
+      "summary": "<p>Key Takeaways In March 2026, a widespread SEO Poisoning campaign leading to malware deployment and tech support scams was identified by the DFIR Report. This campaign was attributed to a scam operation operating out of Rajasthan, India, which our team has dubbed BengalSEO Two "
+    },
+    {
+      "source": "The DFIR Report",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "High",
+      "title": "From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira",
+      "url": "https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/",
+      "published": "Mon, 29 Jun 2026 13:07:17 +0000",
+      "summary": "<p>Key Takeaways In July 2025, BumbleBee malware was deployed via SEO poisoning through a trojanized installer for ManageEngine OpManager. Following initial access, BumbleBee dropped an AdaptixC2 beacon to facilitate further intrusion activities, allowing the threat actor to pivo"
+    },
+    {
+      "source": "Fabian Bader (Cloudbrothers)",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Detection engineering is hard, help your AI",
+      "url": "https://cloudbrothers.info/detection-engineering-is-hard-help-your-ai/",
+      "published": "Fri, 27 Nov 2026 00:00:00 +0000",
+      "summary": "<p>Many of us use AI in some form or another every day in our jobs. As someone who works in cybersecurity, I’m no different. When people talk about AI in the context of a SOC, many think about writing threat reports from online sources or closing alerts with a lot of tokens. But "
+    },
+    {
+      "source": "Fabian Bader (Cloudbrothers)",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Now You See Me: AADGraphActivityLogs",
+      "url": "https://cloudbrothers.info/aadgraphactivitylogs/",
+      "published": "Sun, 10 May 2026 00:49:24 +0000",
+      "summary": "<p>In my series “Detect threats using *GraphActivityLogs” I covered a lot of the basics on how to use different methods to detect certain reconnaissance tooling based on fingerprinting the specific sequence of requests or the volume of requests made to the Microsoft Graph endpoin"
+    },
+    {
+      "source": "Fabian Bader (Cloudbrothers)",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Avoid Entra Conditional Access using alternative token broker",
+      "url": "https://cloudbrothers.info/avoid-entra-conditional-access-sccauth/",
+      "published": "Tue, 07 Apr 2026 00:00:00 +0000",
+      "summary": "<p>In Entra ID, Conditional Access acts as the gatekeeper to any token material. Regardless of whether you want a bearer token or a refresh token, Entra ID will be the entity creating and signing them. But not before Conditional Access has checked your identity, device and networ"
+    },
+    {
+      "source": "Nathan McNulty",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Phishing-Resistant by Default: Microsoft’s Passkey Shift",
+      "url": "https://nathanmcnulty.com/media/2026/10/hip-podcast-microsoft-passkey-shift/",
+      "published": "Tue, 13 Oct 2026 00:00:00 +0000",
+      "summary": "I joined Eric Woodruff and Sean Deuby on the HIP Podcast to discuss Microsoft’s Passkey Shift"
+    },
+    {
+      "source": "Nathan McNulty",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "From Initial Access to Persistence: Abusing Synced Passkeys in Azure",
+      "url": "https://nathanmcnulty.com/media/2026/07/altered-security-synced-passkeys/",
+      "published": "Fri, 17 Jul 2026 00:00:00 +0000",
+      "summary": "I joined Altered Security to discuss synced passkey persistence in Azure, registration flows, detection, and remediation."
+    },
+    {
+      "source": "Nathan McNulty",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Audit device code flow before blocking it",
+      "url": "https://nathanmcnulty.com/notes/entra/audit-device-code-flow/",
+      "published": "Thu, 18 Jun 2026 03:18:22 +0000",
+      "summary": "<p>Have you blocked Device Code flow by default yet?</p>\n<p>If not, here’s my original Graph PowerShell Beta query with paging and a seven-day window added. It can be very slow, so start with a sensible date range:</p>\n<div class=\"highlight\"><pre class=\"chroma\" tabindex=\"0\"><code"
+    },
+    {
+      "source": "Darknet Diaries",
+      "category": "Podcasts",
+      "language": "EN",
+      "priority": "Low",
+      "title": "184: NoirNet 2",
+      "url": "https://darknetdiaries.com/episode/184",
+      "published": "Tue, 15 Dec 2026 08:00:00 -0000",
+      "summary": "<p>A holiday special: NoirNet 2. The office is empty, but someone is still inside the company's servers. One sysadmin stays late to find who's lurking in the wires.</p><h3>Sponsors</h3><p>This episode is sponsored by <a href=\"https://incogni.com/darknet\"><strong>Incogni</strong><"
+    },
+    {
+      "source": "Darknet Diaries",
+      "category": "Podcasts",
+      "language": "EN",
+      "priority": "Low",
+      "title": "183: S1REN",
+      "url": "https://darknetdiaries.com/episode/183/",
+      "published": "Tue, 01 Dec 2026 08:00:00 -0000",
+      "summary": "<p>S1REN breaks into some of the most secure places in the U.S., and companies pay her to do it. But sometimes the doors she opens lead to things she wishes she'd never seen.</p><p>S1REN's Personal Site: <a href=\"https://SirenSecurity.io/\"><strong>SirenSecurity.io</strong></a></p"
+    },
+    {
+      "source": "Darknet Diaries",
+      "category": "Podcasts",
+      "language": "EN",
+      "priority": "Low",
+      "title": "182: Blackshades",
+      "url": "https://darknetdiaries.com/episode/182/",
+      "published": "Tue, 03 Nov 2026 08:00:00 -0000",
+      "summary": "<p>What if you got infected by a friend who wanted to spy on you? This is the story of how BlackShades spread to more than half a million machines, and 97 people got arrested.<br /><br /></p><h3>Sponsors</h3><p>Support for this show comes from <a href=\"https://drata.com/darknetdi"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Low",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "published": "2026-12-18T00:00:00-08:00",
+      "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes a"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Low",
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "published": "2026-12-10T00:00:00-08:00",
+      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these c"
+    },
+    {
+      "source": "Google Project Zero",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Low",
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "published": "2026-11-23T00:00:00-08:00",
+      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to t"
+    },
+    {
+      "source": "Filigran (OpenCTI)",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "Secure by design: deploying remote OpenCTI connectors",
+      "url": "https://filigran.io/blog/secure-by-design-deploying-remote-opencti-connectors",
+      "published": "Wed, 16 Dec 2026 13:51:31 GMT",
+      "summary": "Deploy remote OpenCTI connectors securely by routing their traffic through the OpenCTI API over HTTPS, so your RabbitMQ message broker stays private."
+    },
+    {
+      "source": "Filigran (OpenCTI)",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "Threat intelligence is worth what it changes",
+      "url": "https://filigran.io/blog/threat-intelligence-is-worth-what-it-changes",
+      "published": "Thu, 10 Dec 2026 14:23:00 GMT",
+      "summary": "JP Salles explains how to measure the ROI of threat intelligence by the decisions it drives, for CTI teams and the leaders who fund them."
+    },
+    {
+      "source": "Filigran (OpenCTI)",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "How to plan and prove your post-quantum cryptography migration",
+      "url": "https://filigran.io/blog/how-to-plan-and-prove-your-post-quantum-cryptography-migration",
+      "published": "Mon, 07 Dec 2026 16:16:58 GMT",
+      "summary": "The NSA and Chrome just moved the deadline. Here's how to plan your post-quantum cryptography migration and prove each system has moved."
+    },
+    {
+      "source": "Quarkslab Blog",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "Analysis of a proprietary mesh network protocol",
+      "url": "http://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html",
+      "published": "2026-12-22T00:00:00+01:00",
+      "summary": "<p>Telink Mesh, a proprietary mesh network protocol used by IoT vendors, was reverse-engineered through radio and firmware analysis. The research uncovered several vulnerabilities: a crackable encryption key, insecure OTA updates enabling arbitrary flash read/write, and BLE authe"
+    },
+    {
+      "source": "Quarkslab Blog",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "LinkPi ENC1: You're live... as root",
+      "url": "http://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html",
+      "published": "2026-12-17T00:00:00+01:00",
+      "summary": "<p>Compact video encoders are everywhere. Churches, classrooms, conference rooms, live events and so on. They sit on the network, take a signal and push it to RTMP, SRT, NDI or HLS servers, and nobody really thinks about them once the stream is up. This article shows how two unau"
+    },
+    {
+      "source": "Quarkslab Blog",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "Low",
+      "title": "How to fit a Truck In a Box",
+      "url": "http://blog.quarkslab.com/how-to-fit-a-truck-in-a-box.html",
+      "published": "2026-12-01T00:00:00+01:00",
+      "summary": "<p>In this article, we explain how I built a more or less transportable test bench of an European truck.</p>"
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (Quantum CatDV)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "published": "2026-12-23",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network."
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (Quantum CatDV)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "published": "2026-12-23",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application."
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability (Six Apart Movable Type)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "published": "2026-12-23",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request."
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability (Six Apart Movable Type)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "published": "2026-12-23",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability (ServiceNow ServiceNow AI Platform)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "published": "2026-12-22",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance."
+    }
+  ]
+}

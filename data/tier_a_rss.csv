@@ -1,0 +1,50 @@
+Resource,Category,Language,Priority,Update frequency,Type,Status,Ingestion_Tier,has_rss,Website,RSS / Atom feed,Notes
+CISA Cybersecurity Advisories,Government & standards,EN,High,Daily,Advisories,To follow,Tier A (RSS/Atom),TRUE,https://www.cisa.gov/news-events/cybersecurity-advisories,https://www.cisa.gov/cybersecurity-advisories/all.xml,
+Microsoft Security Blog,Microsoft ecosystem,EN,High,Daily,Blog,To follow,Tier A (RSS/Atom),TRUE,https://www.microsoft.com/security/blog/,https://www.microsoft.com/en-us/security/blog/feed/,"Product news, Microsoft Threat Intelligence posts"
+BleepingComputer,News & awareness,EN,High,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://www.bleepingcomputer.com/,https://www.bleepingcomputer.com/feed/,
+SANS Internet Storm Center,News & awareness,EN,High,Daily,Diary / podcast,To follow,Tier A (RSS/Atom),TRUE,https://isc.sans.edu/,https://isc.sans.edu/rssfeed.xml,Daily diaries on active threats
+The Hacker News,News & awareness,EN,High,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://thehackernews.com/,https://feeds.feedburner.com/TheHackersNews,
+Azure Updates,Microsoft ecosystem,EN,Medium,Daily,Announcements,To follow,Tier A (RSS/Atom),TRUE,https://azure.microsoft.com/updates/,https://www.microsoft.com/releasecommunications/api/v2/azure/rss,Filter by Security category
+CyberScoop,News & awareness,EN,Medium,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://cyberscoop.com/,https://cyberscoop.com/feed/,
+Dark Reading,News & awareness,EN,Medium,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://www.darkreading.com/,https://www.darkreading.com/rss.xml,
+SecurityWeek,News & awareness,EN,Medium,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://www.securityweek.com/,https://feeds.feedburner.com/securityweek,
+The Record (Recorded Future News),News & awareness,EN,Medium,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://therecord.media/,https://therecord.media/feed,
+CERT-FR - Alertes,Institutions (FR),FR,High,Daily,Advisories,To follow,Tier A (RSS/Atom),TRUE,https://www.cert.ssi.gouv.fr/alerte/,https://www.cert.ssi.gouv.fr/alerte/feed/,Critical vulnerability alerts in French
+CERT-FR - Avis,Institutions (FR),FR,High,Daily,Advisories,To follow,Tier A (RSS/Atom),TRUE,https://www.cert.ssi.gouv.fr/avis/,https://www.cert.ssi.gouv.fr/avis/feed/,Patch Tuesday bulletins etc.
+LeMagIT ,Media (FR),FR,High,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://www.lemagit.fr/,https://www.lemagit.fr/rss/ContentSyndication.xml,Feed URL may differ; verify
+Journal du Hacker,Media (FR),FR,Medium,Daily,Aggregator,To follow,Tier A (RSS/Atom),TRUE,https://www.journalduhacker.net/,https://www.journalduhacker.net/rss,
+Le Monde Informatique,Media (FR),FR,Medium,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://www.lemondeinformatique.fr/securite/,https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml,
+Next (next.ink),Media (FR),FR,Medium,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://next.ink/,https://next.ink/feed/,Some content paywalled
+Silicon.fr,Media (FR),FR,Low,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://www.silicon.fr/,https://www.silicon.fr/feed,
+UnderNews,Media (FR),FR,Low,Daily,News,To follow,Tier A (RSS/Atom),TRUE,https://www.undernews.fr/,https://www.undernews.fr/feed,
+Entra.News (Merill Fernando),Microsoft ecosystem,EN,High,Weekly,Newsletter,To follow,Tier A (RSS/Atom),TRUE,https://entra.news/,https://entra.news/feed,Weekly Entra roundup
+Jeffrey Appel,Microsoft ecosystem,EN,High,Weekly,Expert blog,To follow,Tier A (RSS/Atom),TRUE,https://jeffreyappel.nl/,https://jeffreyappel.nl/feed/,Defender / Entra deep dives
+MSRC Blog,Microsoft ecosystem,EN,High,Weekly,Blog,To follow,Tier A (RSS/Atom),TRUE,https://msrc.microsoft.com/blog/,https://msrc.microsoft.com/blog/feed,"Patch Tuesday, vulnerability response"
+Tech Community - Defender XDR,Microsoft ecosystem,EN,High,Weekly,Blog / forum,To follow,Tier A (RSS/Atom),TRUE,https://techcommunity.microsoft.com/category/security-compliance-and-identity,https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftThreatProtectionBlog,Board ID may differ; verify
+Tech Community - Microsoft Entra,Microsoft ecosystem,EN,High,Weekly,Blog / forum,To follow,Tier A (RSS/Atom),TRUE,https://techcommunity.microsoft.com/category/microsoft-entra,https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Identity,Board ID may differ; verify
+Tech Community - Microsoft Sentinel,Microsoft ecosystem,EN,High,Weekly,Blog / forum,To follow,Tier A (RSS/Atom),TRUE,https://techcommunity.microsoft.com/category/security-compliance-and-identity,https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftSentinelBlog,Join discussion space; answering questions builds visibility
+Cisco Talos,Threat intel & research,EN,High,Weekly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://blog.talosintelligence.com/,https://blog.talosintelligence.com/rss/,
+Palo Alto Unit 42,Threat intel & research,EN,High,Weekly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://unit42.paloaltonetworks.com/,https://unit42.paloaltonetworks.com/feed/,
+Azure-Sentinel GitHub repo,Microsoft ecosystem,EN,Medium,Weekly,Code repo,To follow,Tier A (RSS/Atom),TRUE,https://github.com/Azure/Azure-Sentinel,https://github.com/Azure/Azure-Sentinel/commits/master.atom,"Detections, hunting queries, playbooks"
+Tech Community - Defender for Cloud,Microsoft ecosystem,EN,Medium,Weekly,Blog / forum,To follow,Tier A (RSS/Atom),TRUE,https://techcommunity.microsoft.com/category/security-compliance-and-identity,https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftDefenderCloudBlog,Board ID may differ; verify
+Krebs on Security,News & awareness,EN,Medium,Weekly,Blog,To follow,Tier A (RSS/Atom),TRUE,https://krebsonsecurity.com/,https://krebsonsecurity.com/feed/,
+tldr sec,News & awareness,EN,Medium,Weekly,Newsletter,To follow,Tier A (RSS/Atom),TRUE,https://tldrsec.com/,https://tldrsec.com/feed,
+Check Point Research,Threat intel & research,EN,Medium,Weekly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://research.checkpoint.com/,https://research.checkpoint.com/feed/,
+CrowdStrike Blog,Threat intel & research,EN,Medium,Weekly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://www.crowdstrike.com/blog/,https://www.crowdstrike.com/en-us/blog/feed,
+ESET WeLiveSecurity,Threat intel & research,EN,Medium,Weekly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://www.welivesecurity.com/,https://www.welivesecurity.com/en/rss/feed/,
+Huntress Blog,Threat intel & research,EN,Medium,Weekly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://www.huntress.com/blog,https://www.huntress.com/blog/rss.xml,
+Securelist (Kaspersky),Threat intel & research,EN,Medium,Weekly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://securelist.com/,https://securelist.com/feed/,
+Wiz Research,Threat intel & research,EN,Medium,Weekly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://www.wiz.io/blog,https://www.wiz.io/feed/rss.xml,Cloud security
+Schneier on Security,News & awareness,EN,Low,Weekly,Blog,To follow,Tier A (RSS/Atom),TRUE,https://www.schneier.com/,https://www.schneier.com/feed/atom/,
+Risky Business,Podcasts,EN,Low,Weekly,Podcast,To follow,Tier A (RSS/Atom),TRUE,https://risky.biz/,https://risky.biz/feeds/risky-business/,
+Zero Day Initiative,Threat intel & research,EN,Low,Weekly,Vulnerability research,To follow,Tier A (RSS/Atom),TRUE,https://www.zerodayinitiative.com/blog,https://www.zerodayinitiative.com/blog?format=rss,
+NoLimitSecu,Podcasts,FR,High,Weekly,Podcast,To follow,Tier A (RSS/Atom),TRUE,https://www.nolimitsecu.fr/,https://www.nolimitsecu.fr/feed/,
+Sekoia.io Blog,Vendor research (FR),FR,High,Weekly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://blog.sekoia.io/,https://blog.sekoia.io/feed/,"Written in English, French company"
+The DFIR Report,Threat intel & research,EN,High,Monthly,Case studies,To follow,Tier A (RSS/Atom),TRUE,https://thedfirreport.com/,https://thedfirreport.com/feed/,Real intrusion timelines; detection engineering
+Daniel Chronlund,Microsoft ecosystem,EN,Medium,Monthly,Expert blog,To follow,Tier A (RSS/Atom),TRUE,https://danielchronlund.com/,https://danielchronlund.com/feed/,Conditional Access
+Fabian Bader (Cloudbrothers),Microsoft ecosystem,EN,Medium,Monthly,Expert blog,To follow,Tier A (RSS/Atom),TRUE,https://cloudbrothers.info/,https://cloudbrothers.info/index.xml,"Entra, Defender, KQL"
+Nathan McNulty,Microsoft ecosystem,EN,Medium,Monthly,Expert blog,To follow,Tier A (RSS/Atom),TRUE,https://nathanmcnulty.com/,https://nathanmcnulty.com/index.xml,
+Darknet Diaries,Podcasts,EN,Low,Monthly,Podcast,To follow,Tier A (RSS/Atom),TRUE,https://darknetdiaries.com/,https://feeds.megaphone.fm/darknetdiaries,Biweekly episodes
+Google Project Zero,Threat intel & research,EN,Low,Monthly,Vulnerability research,To follow,Tier A (RSS/Atom),TRUE,https://googleprojectzero.blogspot.com/,https://googleprojectzero.blogspot.com/feeds/posts/default,
+Filigran (OpenCTI),Vendor research (FR),FR,Low,Monthly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://filigran.io/,https://filigran.io/feed/,
+Quarkslab Blog,Vendor research (FR),FR,Low,Monthly,Vendor research,To follow,Tier A (RSS/Atom),TRUE,https://blog.quarkslab.com/,https://blog.quarkslab.com/feeds/all.rss.xml,

@@ -1,0 +1,29 @@
+Resource,Category,Language,Priority,Update frequency,Type,Status,Ingestion_Tier,has_rss,Website,RSS / Atom feed,Notes
+LinkedIn: Microsoft Security / Threat Intelligence pages,Community & forums,EN,High,Daily,Social media,To follow,Tier B (API/JSON/Portal),FALSE,https://www.linkedin.com/showcase/microsoft-security/,No feed - visit / subscribe,"Also follow Vasu Jakkal, Sherrod DeGrippo; hashtags #MicrosoftSecurity #Sentinel #ZeroTrust"
+CISA Known Exploited Vulnerabilities,Government & standards,EN,High,Daily,Catalog,To follow,Tier B (API/JSON/Portal),FALSE,https://www.cisa.gov/known-exploited-vulnerabilities-catalog,No feed - visit / subscribe,No RSS; check or use JSON feed
+MSRC Security Update Guide,Microsoft ecosystem,EN,High,Daily,Advisories,To follow,Tier B (API/JSON/Portal),FALSE,https://msrc.microsoft.com/update-guide,No feed - visit / subscribe,CVE advisories; Patch Tuesday 2nd Tuesday monthly
+NIST NVD / CVE.org,Government & standards,EN,Medium,Daily,Database,To follow,Tier B (API/JSON/Portal),FALSE,https://nvd.nist.gov/,No feed - visit / subscribe,
+SANS NewsBites,News & awareness,EN,High,Weekly,Newsletter,To follow,Tier B (API/JSON/Portal),FALSE,https://www.sans.org/newsletters/newsbites/,No feed - visit / subscribe,Email subscription
+Google Threat Intelligence (Mandiant),Threat intel & research,EN,High,Weekly,Vendor research,To follow,Tier B (API/JSON/Portal),FALSE,https://cloud.google.com/blog/topics/threat-intelligence,No feed - visit / subscribe,Check site for feed
+CERT-In Advisories,Government & standards,EN,Medium,Weekly,Advisories,To follow,Tier B (API/JSON/Portal),FALSE,https://www.cert-in.org.in/,No feed - visit / subscribe,India national CERT
+Microsoft Security YouTube / Mechanics,Microsoft ecosystem,EN,Medium,Weekly,Video,To follow,Tier B (API/JSON/Portal),FALSE,https://www.youtube.com/@MicrosoftSecurity,No feed - visit / subscribe,Also search Microsoft Mechanics channel
+Black Hills InfoSec / Blue Team Village,Community & forums,EN,Low,Weekly,Community,To follow,Tier B (API/JSON/Portal),FALSE,https://www.blackhillsinfosec.com/,No feed - visit / subscribe,
+TryHackMe / Hack The Box,Community & forums,EN,Low,Weekly,Practice community,To follow,Tier B (API/JSON/Portal),FALSE,https://tryhackme.com/,No feed - visit / subscribe,Active Discords
+CNIL,Institutions (FR),FR,Medium,Weekly,Institution,To follow,Tier B (API/JSON/Portal),FALSE,https://www.cnil.fr/,No feed - visit / subscribe,RGPD
+Underscore_ (YouTube),Podcasts,FR,Medium,Weekly,Video,To follow,Tier B (API/JSON/Portal),FALSE,https://www.youtube.com/@Underscore_,No feed - visit / subscribe,
+null community (Bangalore) / OWASP Bangalore,Community & forums,EN,High,Monthly,Local chapter,To follow,Tier B (API/JSON/Portal),FALSE,https://null.community/,No feed - visit / subscribe,Local networking
+Microsoft Learn - Security paths,Microsoft ecosystem,EN,High,Monthly,Training,To follow,Tier B (API/JSON/Portal),FALSE,https://learn.microsoft.com/credentials/browse/?products=azure,No feed - visit / subscribe,"SC-900, SC-200, SC-300, SC-100, AZ-500; MCRA; Zero Trust"
+Microsoft Security Community webinars,Microsoft ecosystem,EN,High,Monthly,Webinar series,To follow,Tier B (API/JSON/Portal),FALSE,https://aka.ms/SecurityCommunity,No feed - visit / subscribe,Register for monthly sessions
+ISACA Bangalore / (ISC)2 / CSA India / DSCI,Community & forums,EN,Medium,Monthly,Professional body,To follow,Tier B (API/JSON/Portal),FALSE,https://www.isaca.org/,No feed - visit / subscribe,
+Azure Security Podcast,Podcasts,EN,Medium,Monthly,Podcast,To follow,Tier B (API/JSON/Portal),FALSE,https://azsecuritypodcast.net/,No feed - visit / subscribe,
+Microsoft Threat Intelligence Podcast,Podcasts,EN,Medium,Monthly,Podcast,To follow,Tier B (API/JSON/Portal),FALSE,https://thecyberwire.com/podcasts/microsoft-threat-intelligence,No feed - visit / subscribe,
+Cloud Security Alliance,Government & standards,EN,Low,Monthly,Community / research,To follow,Tier B (API/JSON/Portal),FALSE,https://cloudsecurityalliance.org/,No feed - visit / subscribe,
+Afternoon Cyber Tea (Ann Johnson),Podcasts,EN,Low,Monthly,Podcast,To follow,Tier B (API/JSON/Portal),FALSE,https://www.microsoft.com/security/blog/,No feed - visit / subscribe,Find via Microsoft Security Blog / podcast apps
+Campus Cyber,Community & forums,FR,High,Monthly,Community,To follow,Tier B (API/JSON/Portal),FALSE,https://campuscyber.fr/,No feed - visit / subscribe,Membership; communities of interest
+ANSSI / cyber.gouv.fr,Institutions (FR),FR,High,Monthly,Institution,To follow,Tier B (API/JSON/Portal),FALSE,https://cyber.gouv.fr/,No feed - visit / subscribe,"Panorama de la cybermenace (annual), SecNumCloud, NIS2"
+CLUSIF / Club EBIOS / AFCDP / InterCERT France,Community & forums,FR,Medium,Monthly,Association,To follow,Tier B (API/JSON/Portal),FALSE,https://clusif.fr/,No feed - visit / subscribe,
+Cybermalveillance.gouv.fr,Institutions (FR),FR,Medium,Monthly,Institution,To follow,Tier B (API/JSON/Portal),FALSE,https://www.cybermalveillance.gouv.fr/,No feed - visit / subscribe,
+Orange Cyberdefense,Vendor research (FR),FR,Medium,Monthly,Vendor research,To follow,Tier B (API/JSON/Portal),FALSE,https://www.orangecyberdefense.com/,No feed - visit / subscribe,Security Navigator annual report
+Synacktiv,Vendor research (FR),FR,Low,Monthly,Vendor research,To follow,Tier B (API/JSON/Portal),FALSE,https://www.synacktiv.com/en/publications,No feed - visit / subscribe,Check site for feed
+MITRE ATT&CK / D3FEND / ATLAS,Government & standards,EN,High,Quarterly,Framework,To follow,Tier B (API/JSON/Portal),FALSE,https://attack.mitre.org/,No feed - visit / subscribe,ATLAS covers AI attacks
+OWASP (Top 10 for LLM Apps),Government & standards,EN,Medium,Quarterly,Framework,To follow,Tier B (API/JSON/Portal),FALSE,https://owasp.org/www-project-top-10-for-large-language-model-applications/,No feed - visit / subscribe,
