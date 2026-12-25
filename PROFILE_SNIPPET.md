@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-25 03:56 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-25 12:52 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
@@ -40,8 +40,8 @@
 | `EN` | 🔴 High | [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) | BleepingComputer |
 | `EN` | 🔴 High | [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/) | BleepingComputer |
 | `EN` | 🔴 High | [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/) | BleepingComputer |
+| `EN` | 🔴 High | [Wireshark's Distribution Feature, (Fri, Dec 25th)](https://isc.sans.edu/diary/rss/33654) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [Wireshark's Process Metadata Capture, (Wed, Dec 23rd)](https://isc.sans.edu/diary/rss/33650) | SANS Internet Storm Center |
-| `EN` | 🔴 High | [ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)](https://isc.sans.edu/diary/rss/33652) | SANS Internet Storm Center |
 
 ### ![Institutions (FR)](https://img.shields.io/badge/Institutions%20(FR)-1E3A8A?style=for-the-badge&labelColor=0F172A)
 
