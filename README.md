@@ -1,7 +1,7 @@
 <!-- FEED:START -->
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-25 12:52 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-25 22:20 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
@@ -38,9 +38,9 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `EN` | 🔴 High | [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/) | BleepingComputer |
 | `EN` | 🔴 High | [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) | BleepingComputer |
 | `EN` | 🔴 High | [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/) | BleepingComputer |
-| `EN` | 🔴 High | [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/) | BleepingComputer |
 | `EN` | 🔴 High | [Wireshark's Distribution Feature, (Fri, Dec 25th)](https://isc.sans.edu/diary/rss/33654) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [Wireshark's Process Metadata Capture, (Wed, Dec 23rd)](https://isc.sans.edu/diary/rss/33650) | SANS Internet Storm Center |
 
@@ -61,8 +61,8 @@
 | `FR` | 🔴 High | [DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM](https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM) | LeMagIT |
 | `FR` | 🔴 High | [IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027](https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027) | LeMagIT |
 | `FR` | 🔴 High | [2027 : la SaaSpocalypse s’éloigne pour les éditeurs](https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais) | LeMagIT |
-| `FR` | 🟠 Medium | [Ma stack Plex fonctionne. J’ai donc testé Silo Media Server.](https://badraxas.com/test-silo-media-server/) | Journal du Hacker |
-| `FR` | 🟠 Medium | [Human Coders News #792 · 10 news partagées par la communauté](https://news.humancoders.com/newsletter/792) | Journal du Hacker |
+| `FR` | 🟠 Medium | [Fuites de données de décembre 2026 : les causes de la vague](https://ostraca.fr/blog/fuites-de-donnees-decembre-2026-causes/) | Journal du Hacker |
+| `FR` | 🟠 Medium | [Veille 88 - 35 actus qu'il ne fallait pas rater cette semaine](https://www.camilleroux.com/keytremor-macbook-claude-opus-5-6-veille-88/) | Journal du Hacker |
 
 ### ![Vendor research (FR)](https://img.shields.io/badge/Vendor%20research%20(FR)-3730A3?style=for-the-badge&labelColor=0F172A)
 

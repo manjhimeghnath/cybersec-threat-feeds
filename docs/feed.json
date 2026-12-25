@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:52:04.134709+00:00",
+  "updated_at": "2026-12-25T22:20:05.342725+00:00",
   "count": 140,
   "items": [
     {
@@ -67,6 +67,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "published": "Fri, 25 Dec 2026 10:21:32 -0500",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "published": "Thu, 24 Dec 2026 15:35:45 -0500",
@@ -81,16 +91,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "published": "Thu, 24 Dec 2026 09:00:43 -0500",
       "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "published": "Thu, 24 Dec 2026 08:02:50 -0500",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
     },
     {
       "source": "SANS Internet Storm Center",
@@ -127,30 +127,30 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "published": "Fri, 25 Dec 2026 15:31:01 +0530",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earli"
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to "
     },
     {
       "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "published": "Fri, 25 Dec 2026 14:45:38 +0530",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three wa"
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and "
     },
     {
       "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "published": "Fri, 25 Dec 2026 12:23:34 +0530",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday "
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "published": "Fri, 25 Dec 2026 21:23:47 +0530",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 "
     },
     {
       "source": "Azure Updates",
@@ -397,30 +397,40 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
+      "title": "Fuites de données de décembre 2026 : les causes de la vague",
+      "url": "https://ostraca.fr/blog/fuites-de-donnees-decembre-2026-causes/",
+      "published": "Fri, 25 Dec 2026 19:08:50 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/sk0svv/fuites_de_donn_es_de_d_cembre_2026_les\">Comments</a></p>"
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "Veille 88 - 35 actus qu'il ne fallait pas rater cette semaine",
+      "url": "https://www.camilleroux.com/keytremor-macbook-claude-opus-5-6-veille-88/",
+      "published": "Fri, 25 Dec 2026 20:17:40 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/in0dej/veille_88_35_actus_quil_ne_fallait_pas\">Comments</a></p>"
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
       "title": "Ma stack Plex fonctionne. J’ai donc testé Silo Media Server.",
       "url": "https://badraxas.com/test-silo-media-server/",
       "published": "Thu, 24 Dec 2026 16:02:15 +0100",
       "summary": "<p><a href=\"https://www.journalduhacker.net/s/lgkcis/ma_stack_plex_fonctionne_j_ai_donc_test\">Comments</a></p>"
     },
     {
-      "source": "Journal du Hacker",
+      "source": "Le Monde Informatique",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Human Coders News #792 · 10 news partagées par la communauté",
-      "url": "https://news.humancoders.com/newsletter/792",
-      "published": "Thu, 24 Dec 2026 12:00:49 +0100",
-      "summary": "<p><a href=\"https://www.journalduhacker.net/s/lmjedk/human_coders_news_792_10_news_partag_es_par\">Comments</a></p>"
-    },
-    {
-      "source": "Journal du Hacker",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "Actualité Cybersécurité de la semaine du 21/12/2026",
-      "url": "https://newsletter.erreur403.fr/p/erreur-403-107-le-portail-alphatango-des-utilisateurs-de-drones-et-connecteurs-bancaires-de-cegid-at",
-      "published": "Thu, 24 Dec 2026 11:20:05 +0100",
-      "summary": "<p>🎄Erreur 403 | #107 - Le portail AlphaTango des utilisateurs de drones et les connecteurs bancaires de Cegid victime d’une cyberattaque</p>\n<p>Le portail AlphaTango down, 9 mises en examen dans l’affaire Arkéa, cyberattaque chez Cegid, zero-day iOS exploitée, 10 000 skills ma"
+      "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+      "published": "Fri, 25 Dec 2026 15:27:38 GMT",
+      "summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à l'aéroport de Nice. Parmi les incidents rév"
     },
     {
       "source": "Le Monde Informatique",
@@ -441,16 +451,6 @@
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
       "published": "Thu, 24 Dec 2026 15:21:41 GMT",
       "summary": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution. En décembre, deux autres entités du groupe, BGL BNP Paribas au Luxembourg et Floa en France, ont également été touchées par des incidents."
-    },
-    {
-      "source": "Le Monde Informatique",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
-      "published": "Thu, 24 Dec 2026 08:00:00 GMT",
-      "summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal configurés révèlent comment les agents se répar"
     },
     {
       "source": "Next (next.ink)",
@@ -827,20 +827,20 @@
       "category": "Threat intel & research",
       "language": "EN",
       "priority": "Medium",
-      "title": "14th December– Threat Intelligence Report",
-      "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
-      "published": "Mon, 14 Dec 2026 15:52:09 +0000",
-      "summary": "<p>For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, promp"
+      "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+      "url": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+      "published": "Wed, 16 Dec 2026 15:07:30 +0000",
+      "summary": "<p>Key Findings  The Vulnerability  CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to reach a built-in ASP.NET page. The attacker’s "
     },
     {
       "source": "Check Point Research",
       "category": "Threat intel & research",
       "language": "EN",
       "priority": "Medium",
-      "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
-      "url": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-      "published": "Thu, 10 Dec 2026 15:38:28 +0000",
-      "summary": "<p>As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when every agent is authenticated and auth"
+      "title": "14th December– Threat Intelligence Report",
+      "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
+      "published": "Mon, 14 Dec 2026 15:52:09 +0000",
+      "summary": "<p>For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, promp"
     },
     {
       "source": "CrowdStrike Blog",
@@ -997,6 +997,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "Low",
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "published": "2026-12-25T22:01:41Z",
+      "summary": "<p>Scientists are <a href=\"https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino\">warning</a> that this season’s El Nino will result in more jumbo squid off the Calfornia coast.</p>"
+    },
+    {
+      "source": "Schneier on Security",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Low",
       "title": "Anthropic’s 222 Cryptography Research Results",
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
       "published": "2026-12-24T12:07:46Z",
@@ -1011,16 +1021,6 @@
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
       "published": "2026-12-23T12:01:00Z",
       "summary": "<p><em>This essay was written with Barath Raghavan, and originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai\">The Guardian</a>.</em></p>\n<p>AI is coming for biology.</p>\n<p>Last week, Anthropic <a href=\"https://www.an"
-    },
-    {
-      "source": "Schneier on Security",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "Low",
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "published": "2026-12-21T12:02:10Z",
-      "summary": "<p>Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “<a href=\"https://muse.ai/blog/muse-interests-connector\">interests</a>“:</p>\n<blockquote><p>We are introducing Interests, an optional ne"
     },
     {
       "source": "Risky Business",
