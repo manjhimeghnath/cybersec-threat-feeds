@@ -1,7 +1,7 @@
 <!-- FEED:START -->
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-24 20:19 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-25 03:56 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
@@ -38,9 +38,9 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `EN` | 🔴 High | [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) | BleepingComputer |
 | `EN` | 🔴 High | [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/) | BleepingComputer |
 | `EN` | 🔴 High | [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/) | BleepingComputer |
-| `EN` | 🔴 High | [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/) | BleepingComputer |
 | `EN` | 🔴 High | [Wireshark's Process Metadata Capture, (Wed, Dec 23rd)](https://isc.sans.edu/diary/rss/33650) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)](https://isc.sans.edu/diary/rss/33652) | SANS Internet Storm Center |
 
@@ -61,8 +61,8 @@
 | `FR` | 🔴 High | [DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM](https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM) | LeMagIT |
 | `FR` | 🔴 High | [IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027](https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027) | LeMagIT |
 | `FR` | 🔴 High | [2027 : la SaaSpocalypse s’éloigne pour les éditeurs](https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais) | LeMagIT |
+| `FR` | 🟠 Medium | [Ma stack Plex fonctionne. J’ai donc testé Silo Media Server.](https://badraxas.com/test-silo-media-server/) | Journal du Hacker |
 | `FR` | 🟠 Medium | [Human Coders News #792 · 10 news partagées par la communauté](https://news.humancoders.com/newsletter/792) | Journal du Hacker |
-| `FR` | 🟠 Medium | [Requête PostgreSQL lente malgré un index : l'index couvrant](https://blog.nicolasgros.com/requete-postgresql-lente-index-couvrant) | Journal du Hacker |
 
 ### ![Vendor research (FR)](https://img.shields.io/badge/Vendor%20research%20(FR)-3730A3?style=for-the-badge&labelColor=0F172A)
 

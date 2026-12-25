@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T20:19:54.514185+00:00",
-  "count": 140,
+  "updated_at": "2026-12-25T03:56:27.648612+00:00",
+  "count": 137,
   "items": [
     {
       "source": "CISA Cybersecurity Advisories",
@@ -67,6 +67,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "published": "Thu, 24 Dec 2026 15:35:45 -0500",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "published": "Thu, 24 Dec 2026 09:00:43 -0500",
@@ -81,16 +91,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
       "published": "Thu, 24 Dec 2026 08:02:50 -0500",
       "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "published": "Thu, 24 Dec 2026 05:50:25 -0500",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]"
     },
     {
       "source": "SANS Internet Storm Center",
@@ -397,6 +397,16 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
+      "title": "Ma stack Plex fonctionne. J’ai donc testé Silo Media Server.",
+      "url": "https://badraxas.com/test-silo-media-server/",
+      "published": "Thu, 24 Dec 2026 16:02:15 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/lgkcis/ma_stack_plex_fonctionne_j_ai_donc_test\">Comments</a></p>"
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
       "title": "Human Coders News #792 · 10 news partagées par la communauté",
       "url": "https://news.humancoders.com/newsletter/792",
       "published": "Thu, 24 Dec 2026 12:00:49 +0100",
@@ -411,16 +421,6 @@
       "url": "https://blog.nicolasgros.com/requete-postgresql-lente-index-couvrant",
       "published": "Wed, 23 Dec 2026 09:46:48 +0100",
       "summary": "<p><a href=\"https://www.journalduhacker.net/s/l25amm/requ_te_postgresql_lente_malgr_un_index\">Comments</a></p>"
-    },
-    {
-      "source": "Journal du Hacker",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "Play Integrity et GrapheneOS : pourquoi des applis le refusent",
-      "url": "https://maelgangloff.fr/blog/fr/google-play-integrity-grapheneos/",
-      "published": "Mon, 21 Dec 2026 13:03:26 +0100",
-      "summary": "<p><a href=\"https://www.journalduhacker.net/s/9edfem/play_integrity_et_grapheneos_pourquoi\">Comments</a></p>"
     },
     {
       "source": "Le Monde Informatique",
@@ -571,36 +571,6 @@
       "url": "https://entra.news/p/entra-news-179-this-week-in-microsoft",
       "published": "Sun, 13 Dec 2026 07:44:59 GMT",
       "summary": "👋 Hi, Merill and Joshua here with this week’s roundup of the latest news on Microsoft Entra from around the globe 🌍."
-    },
-    {
-      "source": "Jeffrey Appel",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "High",
-      "title": "Microsoft Defender: From 30 to 90 Days of Included Data Retention with ISOC",
-      "url": "https://jeffreyappel.nl/microsoft-defender-from-30-to-90-days-of-included-data-retention-with-isoc/",
-      "published": "Mon, 30 Nov 2026 19:57:36 +0000",
-      "summary": "<p>Microsoft has quietly made one of the most useful changes to Defender XDR in a long time: 90 days of Advanced Hunting data retention, included in your existing eligible license. TL;DR: Microsoft is extending included Defender XDR data retention from...</p>\n<p>Het bericht <a hr"
-    },
-    {
-      "source": "Jeffrey Appel",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "High",
-      "title": "Defender Monthly News – November 2026",
-      "url": "https://jeffreyappel.nl/defender-monthly-news-november-2026/",
-      "published": "Wed, 25 Nov 2026 12:14:34 +0000",
-      "summary": "<p>Ignite 2026 just changed where your SOC lives. Sentinel customers can now opt in to ISOC in Microsoft Defender. Microsoft Perception is generally available, with AI agents that triage, investigate and write detections for you. And Sentinel in the Azure...</p>\n<p>Het bericht <a"
-    },
-    {
-      "source": "Jeffrey Appel",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "High",
-      "title": "CIS Benchmark Auditing in Microsoft Intune Explained",
-      "url": "https://jeffreyappel.nl/cis-benchmark-auditing-in-microsoft-intune-explained/",
-      "published": "Tue, 24 Nov 2026 11:13:51 +0000",
-      "summary": "<p>Intune shows a policy as applied. But does the device actually meet the CIS benchmark? Until now, Intune couldn’t answer that question on its own. That changes with the CIS Microsoft Intune for Windows 11 Benchmark (Audit Only) baseline. It...</p>\n<p>Het bericht <a href=\"https"
     },
     {
       "source": "Tech Community - Defender XDR",
