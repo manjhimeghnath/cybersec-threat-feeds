@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:54:13.608102+00:00",
+  "updated_at": "2026-12-26T12:09:56.703372+00:00",
   "count": 140,
   "items": [
     {
@@ -127,30 +127,30 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attacke"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "published": "Sat, 26 Dec 2026 12:16:11 +0530",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout "
+    },
+    {
+      "source": "The Hacker News",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "published": "Sat, 26 Dec 2026 03:40:54 +0530",
       "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to "
-    },
-    {
-      "source": "The Hacker News",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "published": "Fri, 25 Dec 2026 22:49:21 +0530",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and "
     },
     {
       "source": "Azure Updates",
