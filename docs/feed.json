@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:20:05.342725+00:00",
+  "updated_at": "2026-12-26T03:54:13.608102+00:00",
   "count": 140,
   "items": [
     {
@@ -127,6 +127,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "published": "Sat, 26 Dec 2026 03:40:54 +0530",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "published": "Fri, 25 Dec 2026 23:58:52 +0530",
@@ -141,16 +151,6 @@
       "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "published": "Fri, 25 Dec 2026 22:49:21 +0530",
       "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and "
-    },
-    {
-      "source": "The Hacker News",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "published": "Fri, 25 Dec 2026 21:23:47 +0530",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 "
     },
     {
       "source": "Azure Updates",
