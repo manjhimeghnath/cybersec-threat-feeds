@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:09:56.703372+00:00",
+  "updated_at": "2026-12-26T21:14:45.133513+00:00",
   "count": 140,
   "items": [
     {
@@ -67,30 +67,30 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "published": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "published": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
     },
     {
       "source": "BleepingComputer",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "published": "Thu, 24 Dec 2026 15:35:45 -0500",
-      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "published": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]"
     },
     {
       "source": "BleepingComputer",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "published": "Sat, 26 Dec 2026 09:31:40 -0500",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]"
     },
     {
       "source": "SANS Internet Storm Center",
@@ -457,6 +457,16 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
+      "title": "Flock : Petit Best-of Vol.1",
+      "url": "https://next.ink/274046/flock-petit-best-of-vol-1/",
+      "published": "Sat, 26 Dec 2026 12:37:00 +0000",
+      "summary": "L’heure est au bilan de cette année particulièrement chargée en événements surréalistes mais pourtant bien réels. La première BD vous est offerte en consultation directe, pour les autres il vous faudra cliquer sur les images afin de découvrir le fin mot de l’histoire. Commençons "
+    },
+    {
+      "source": "Next (next.ink)",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
       "title": "Next vous souhaite un joyeux réveillon de Noël !",
       "url": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
       "published": "Thu, 24 Dec 2026 16:17:00 +0000",
@@ -471,16 +481,6 @@
       "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
       "published": "Thu, 24 Dec 2026 15:06:29 +0000",
       "summary": "Le bon vieux billet de banque garde quelques avantages, à commencer par celui de ne pas avoir besoin d’être connecté à internet pour régler des achats. Face à la multiplication des cyberattaques, les autorités au Canada et en Europe rappellent les vertus de l’argent liquide. Les "
-    },
-    {
-      "source": "Next (next.ink)",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
-      "url": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
-      "published": "Thu, 24 Dec 2026 14:15:16 +0000",
-      "summary": "Quantifier un modèle réduit de manière importante l’espace occupé en mémoire et permet de tourner sur des cartes plus petites. Diviser la taille des poids par deux, quatre voire quasiment 10 a-t-elle une incidence forte sur les performances ? Qu’en est-il de la vitesse de générat"
     },
     {
       "source": "Silicon.fr",
