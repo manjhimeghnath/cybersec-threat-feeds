@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:24:14.759793+00:00",
+  "updated_at": "2026-12-27T21:43:38.268693+00:00",
   "count": 140,
   "items": [
     {
@@ -67,30 +67,30 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "published": "Sun, 27 Dec 2026 10:37:46 -0500",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "published": "Sat, 26 Dec 2026 11:49:38 -0500",
       "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "published": "Sat, 26 Dec 2026 10:32:34 -0500",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "published": "Sat, 26 Dec 2026 09:31:40 -0500",
-      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]"
     },
     {
       "source": "SANS Internet Storm Center",
@@ -397,6 +397,16 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
+      "title": "Side channel attack : comment une puce trahit ses secrets sans être piratée",
+      "url": "https://dunalis.fr/blog/side-channel-attack-canal-auxiliaire",
+      "published": "Sun, 27 Dec 2026 17:34:03 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/iyxfrt/side_channel_attack_comment_une_puce\">Comments</a></p>"
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
       "title": "Tutoriel Traefik pas à pas, de Docker Compose à Let's Encrypt",
       "url": "https://www.rudeops.com/guides/traefik",
       "published": "Sat, 26 Dec 2026 12:36:27 +0100",
@@ -411,16 +421,6 @@
       "url": "https://ostraca.fr/blog/fuites-de-donnees-decembre-2026-causes/",
       "published": "Fri, 25 Dec 2026 19:08:50 +0100",
       "summary": "<p><a href=\"https://www.journalduhacker.net/s/sk0svv/fuites_de_donn_es_de_d_cembre_2026_les\">Comments</a></p>"
-    },
-    {
-      "source": "Journal du Hacker",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "Veille 88 - 35 actus qu'il ne fallait pas rater cette semaine",
-      "url": "https://www.camilleroux.com/keytremor-macbook-claude-opus-5-6-veille-88/",
-      "published": "Fri, 25 Dec 2026 20:17:40 +0100",
-      "summary": "<p><a href=\"https://www.journalduhacker.net/s/in0dej/veille_88_35_actus_quil_ne_fallait_pas\">Comments</a></p>"
     },
     {
       "source": "Le Monde Informatique",
