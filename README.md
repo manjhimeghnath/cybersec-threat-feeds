@@ -1,7 +1,7 @@
 <!-- FEED:START -->
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-27 03:33 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-27 12:24 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
@@ -41,8 +41,8 @@
 | `EN` | 🔴 High | [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/) | BleepingComputer |
 | `EN` | 🔴 High | [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/) | BleepingComputer |
 | `EN` | 🔴 High | [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/) | BleepingComputer |
+| `EN` | 🔴 High | [Wireshark 5.0.1 Released, (Sun, Dec 27th)](https://isc.sans.edu/diary/rss/33656) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [Wireshark's Distribution Feature, (Fri, Dec 25th)](https://isc.sans.edu/diary/rss/33654) | SANS Internet Storm Center |
-| `EN` | 🔴 High | [Wireshark's Process Metadata Capture, (Wed, Dec 23rd)](https://isc.sans.edu/diary/rss/33650) | SANS Internet Storm Center |
 
 ### ![Institutions (FR)](https://img.shields.io/badge/Institutions%20(FR)-1E3A8A?style=for-the-badge&labelColor=0F172A)
 
@@ -61,8 +61,8 @@
 | `FR` | 🔴 High | [DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM](https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM) | LeMagIT |
 | `FR` | 🔴 High | [IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027](https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027) | LeMagIT |
 | `FR` | 🔴 High | [2027 : la SaaSpocalypse s’éloigne pour les éditeurs](https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais) | LeMagIT |
+| `FR` | 🟠 Medium | [Tutoriel Traefik pas à pas, de Docker Compose à Let's Encrypt](https://www.rudeops.com/guides/traefik) | Journal du Hacker |
 | `FR` | 🟠 Medium | [Fuites de données de décembre 2026 : les causes de la vague](https://ostraca.fr/blog/fuites-de-donnees-decembre-2026-causes/) | Journal du Hacker |
-| `FR` | 🟠 Medium | [Veille 88 - 35 actus qu'il ne fallait pas rater cette semaine](https://www.camilleroux.com/keytremor-macbook-claude-opus-5-6-veille-88/) | Journal du Hacker |
 
 ### ![Vendor research (FR)](https://img.shields.io/badge/Vendor%20research%20(FR)-3730A3?style=for-the-badge&labelColor=0F172A)
 

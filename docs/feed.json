@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:33:36.216812+00:00",
+  "updated_at": "2026-12-27T12:24:14.759793+00:00",
   "count": 140,
   "items": [
     {
@@ -97,6 +97,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "published": "Sun, 27 Dec 2026 09:37:43 GMT",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.\r"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
       "url": "https://isc.sans.edu/diary/rss/33654",
       "published": "Fri, 25 Dec 2026 10:15:10 GMT",
@@ -111,16 +121,6 @@
       "url": "https://isc.sans.edu/diary/rss/33650",
       "published": "Wed, 23 Dec 2026 08:24:03 GMT",
       "summary": "Wireshark has a new feature: process metadata capture.\r"
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33652",
-      "published": "Wed, 23 Dec 2026 02:00:02 GMT",
-      "summary": ""
     },
     {
       "source": "The Hacker News",
@@ -397,6 +397,16 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
+      "title": "Tutoriel Traefik pas à pas, de Docker Compose à Let's Encrypt",
+      "url": "https://www.rudeops.com/guides/traefik",
+      "published": "Sat, 26 Dec 2026 12:36:27 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/4wa1bd/tutoriel_traefik_pas_pas_de_docker\">Comments</a></p>"
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
       "title": "Fuites de données de décembre 2026 : les causes de la vague",
       "url": "https://ostraca.fr/blog/fuites-de-donnees-decembre-2026-causes/",
       "published": "Fri, 25 Dec 2026 19:08:50 +0100",
@@ -411,16 +421,6 @@
       "url": "https://www.camilleroux.com/keytremor-macbook-claude-opus-5-6-veille-88/",
       "published": "Fri, 25 Dec 2026 20:17:40 +0100",
       "summary": "<p><a href=\"https://www.journalduhacker.net/s/in0dej/veille_88_35_actus_quil_ne_fallait_pas\">Comments</a></p>"
-    },
-    {
-      "source": "Journal du Hacker",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "Ma stack Plex fonctionne. J’ai donc testé Silo Media Server.",
-      "url": "https://badraxas.com/test-silo-media-server/",
-      "published": "Thu, 24 Dec 2026 16:02:15 +0100",
-      "summary": "<p><a href=\"https://www.journalduhacker.net/s/lgkcis/ma_stack_plex_fonctionne_j_ai_donc_test\">Comments</a></p>"
     },
     {
       "source": "Le Monde Informatique",
@@ -727,6 +727,16 @@
       "category": "Microsoft ecosystem",
       "language": "EN",
       "priority": "Medium",
+      "title": "[XDR migration toolkit] Recognize native Advanced Hunting tables and …",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/6e2339fb07e60ce92a1ba05db891e107fff54a76",
+      "published": "2026-12-27T09:16:37Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">[XDR migration toolkit] Recognize native Advanced Hunting tables and graph-match in workbooks (#16008)\n\n* Recognize native Advanced Hunting tables and graph operators in workbook validation\n\nCo-authored-by: Copilot <223556219+Copil"
+    },
+    {
+      "source": "Azure-Sentinel GitHub repo",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
       "title": "Merge pull request #16028 from gunjanmj/qcrypton-azure-gov-cloud",
       "url": "https://github.com/Azure/Azure-Sentinel/commit/930df48470584d6400b46e63734f06ed34ae4021",
       "published": "2026-12-24T13:26:39Z",
@@ -741,16 +751,6 @@
       "url": "https://github.com/Azure/Azure-Sentinel/commit/03398e373e4c418643ea0626493443017d4011ae",
       "published": "2026-12-24T13:26:07Z",
       "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #15932 from keyoke/users/gaemslie/dynatrace-remove-deprecated\n\nDynatrace: Remove legacy V1 connectors and deprecated playbook (3.0.5)</pre>"
-    },
-    {
-      "source": "Azure-Sentinel GitHub repo",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "Merge pull request #16054 from EnisAksu/cybereinforce-3.2.0",
-      "url": "https://github.com/Azure/Azure-Sentinel/commit/828b3d9288baf165d211b9d0518b93369cc24a32",
-      "published": "2026-12-24T11:50:53Z",
-      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #16054 from EnisAksu/cybereinforce-3.2.0\n\nCybereinforce solution 3.2.0: AI Security analytics rules</pre>"
     },
     {
       "source": "Tech Community - Defender for Cloud",
