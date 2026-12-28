@@ -1,7 +1,7 @@
 <!-- FEED:START -->
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-28 03:57 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-28 15:10 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
@@ -31,16 +31,16 @@
 | `EN` | 🔴 High | [Pour one out for our incident response friends](https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/) | Cisco Talos |
 | `EN` | 🔴 High | [Bridging PR and cyber research with Blake Thompson Heuer](https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/) | Cisco Talos |
 | `EN` | 🔴 High | [Microsoft Releases Update to Address CVE-2026-105519](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/) | Cisco Talos |
+| `EN` | 🔴 High | [Abuse with RMMs: The Needle in a Haystack](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) | Palo Alto Unit 42 |
 | `EN` | 🔴 High | [2026 Wrapped: Unit 42 Insights Edition](https://unit42.paloaltonetworks.com/2026-insights-wrapped/) | Palo Alto Unit 42 |
-| `EN` | 🔴 High | [A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127](https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/) | Palo Alto Unit 42 |
 
 ### ![News & awareness](https://img.shields.io/badge/News%20%26%20awareness-0F766E?style=for-the-badge&labelColor=1E293B)
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
-| `EN` | 🔴 High | [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/) | BleepingComputer |
-| `EN` | 🔴 High | [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/) | BleepingComputer |
-| `EN` | 🔴 High | [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/) | BleepingComputer |
+| `EN` | 🔴 High | [Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/) | BleepingComputer |
+| `EN` | 🔴 High | [Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/) | BleepingComputer |
+| `EN` | 🔴 High | [Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/) | BleepingComputer |
 | `EN` | 🔴 High | [Wireshark 5.0.1 Released, (Sun, Dec 27th)](https://isc.sans.edu/diary/rss/33656) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [Wireshark's Distribution Feature, (Fri, Dec 25th)](https://isc.sans.edu/diary/rss/33654) | SANS Internet Storm Center |
 
@@ -58,11 +58,11 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `FR` | 🔴 High | [SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »](https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA) | LeMagIT |
 | `FR` | 🔴 High | [DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM](https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM) | LeMagIT |
 | `FR` | 🔴 High | [IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027](https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027) | LeMagIT |
-| `FR` | 🔴 High | [2027 : la SaaSpocalypse s’éloigne pour les éditeurs](https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais) | LeMagIT |
+| `FR` | 🟠 Medium | [Clé GPG sur YubiKey : rotation hors ligne avec Tails](https://maelgangloff.fr/blog/fr/rotation-cle-gpg-ceremonie-yubikey/) | Journal du Hacker |
 | `FR` | 🟠 Medium | [Side channel attack : comment une puce trahit ses secrets sans être piratée](https://dunalis.fr/blog/side-channel-attack-canal-auxiliaire) | Journal du Hacker |
-| `FR` | 🟠 Medium | [Tutoriel Traefik pas à pas, de Docker Compose à Let's Encrypt](https://www.rudeops.com/guides/traefik) | Journal du Hacker |
 
 ### ![Vendor research (FR)](https://img.shields.io/badge/Vendor%20research%20(FR)-3730A3?style=for-the-badge&labelColor=0F172A)
 
