@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-29T14:16:32.013604+00:00",
-  "count": 137,
+  "updated_at": "2026-12-29T22:57:35.518030+00:00",
+  "count": 140,
   "items": [
+    {
+      "source": "CISA Cybersecurity Advisories",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "published": "Tue, 29 Dec 26 12:00:00 +0000",
+      "summary": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\">\n<p>CISA has added four new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Cat"
+    },
     {
       "source": "CISA Cybersecurity Advisories",
       "category": "Government & standards",
@@ -21,16 +31,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "published": "Wed, 23 Dec 26 12:00:00 +0000",
       "summary": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\">\n<p>CISA has added four new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\" target=\"_blank\"><u>Known Exploited Vulnerabi"
-    },
-    {
-      "source": "CISA Cybersecurity Advisories",
-      "category": "Government & standards",
-      "language": "EN",
-      "priority": "High",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "published": "Tue, 22 Dec 26 12:00:00 +0000",
-      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added two new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<"
     },
     {
       "source": "Microsoft Security Blog",
@@ -67,30 +67,40 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "published": "Tue, 29 Dec 2026 07:28:42 -0500",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]"
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "published": "Tue, 29 Dec 2026 15:36:45 -0500",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
     },
     {
       "source": "BleepingComputer",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "published": "Tue, 29 Dec 2026 05:56:50 -0500",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]"
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "published": "Tue, 29 Dec 2026 14:17:32 -0500",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
     },
     {
       "source": "BleepingComputer",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "published": "Tue, 29 Dec 2026 04:16:32 -0500",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]"
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "published": "Tue, 29 Dec 2026 11:32:43 -0500",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33660",
+      "published": "Tue, 29 Dec 2026 15:39:31 GMT",
+      "summary": ""
     },
     {
       "source": "SANS Internet Storm Center",
@@ -113,44 +123,34 @@
       "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.\r"
     },
     {
-      "source": "SANS Internet Storm Center",
+      "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
-      "url": "https://isc.sans.edu/diary/rss/33654",
-      "published": "Fri, 25 Dec 2026 10:15:10 GMT",
-      "summary": "Wireshark has a new, nifty feature: distribution statistics.\r"
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "published": "Tue, 29 Dec 2026 21:41:48 +0530",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone "
     },
     {
       "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "published": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs "
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "published": "Tue, 29 Dec 2026 21:41:45 +0530",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued"
     },
     {
       "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "published": "Tue, 29 Dec 2026 18:01:15 +0530",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) id"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "published": "Tue, 29 Dec 2026 17:45:11 +0530",
-      "summary": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning "
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "published": "Tue, 29 Dec 2026 21:37:53 +0530",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to ru"
     },
     {
       "source": "Azure Updates",
@@ -160,7 +160,7 @@
       "title": "[Launched] Generally Available: IPv6 support for Application Gateway WAF",
       "url": "https://azure.microsoft.com/updates?id=573861",
       "published": "Mon, 05 Oct 2026 17:41:41 Z",
-      "summary": "Pv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use"
+      "summary": "IPv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use"
     },
     {
       "source": "Azure Updates",
@@ -187,30 +187,40 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "In 2027, the hardest part of remediation will be the fix itself",
-      "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
-      "published": "Tue, 29 Dec 2026 11:00:00 +0000",
-      "summary": "<p>AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027.</p>\n<p>The post <a href=\"https://cyberscoop.com/2027-software-vulnerabilit"
+      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+      "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "published": "Tue, 29 Dec 2026 17:37:06 +0000",
+      "summary": "<p>Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.</p>\n<p>The post <a href=\"https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/\">Hackers made off with Google’s AI code, company says in"
     },
     {
       "source": "CyberScoop",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Google is putting crypto-cracking guardrails on Gemini",
-      "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
-      "published": "Mon, 28 Dec 2026 16:59:13 +0000",
-      "summary": "<p>Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. </p>\n<p>The post <a href=\"https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/\">Google is putting crypto-cracking guardrails on "
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+      "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+      "published": "Tue, 29 Dec 2026 17:34:19 +0000",
+      "summary": "<p>As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data.</p>\n<p>The post <a href=\"https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/\">Following outc"
     },
     {
       "source": "CyberScoop",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Exposed servers reveal how AI agents are going after the US government",
-      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "published": "Thu, 24 Dec 2026 18:55:23 +0000",
-      "summary": "<p>Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.</p>\n<p>The post <a href=\"https://cyberscoop.com/exposed-server"
+      "title": "Hackers breached Citrix’s cloud service for managing work devices",
+      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "published": "Tue, 29 Dec 2026 15:34:59 +0000",
+      "summary": "<p>The company says customers should assume their stored credentials, keys, and certificates are compromised, and replace them.</p>\n<p>The post <a href=\"https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/\">Hackers breached Citrix’s cloud ser"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "published": "Tue, 29 Dec 2026 14:30:00 GMT",
+      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize."
     },
     {
       "source": "Dark Reading",
@@ -233,14 +243,14 @@
       "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it."
     },
     {
-      "source": "Dark Reading",
+      "source": "SecurityWeek",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
-      "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
-      "published": "Mon, 28 Dec 2026 14:00:00 GMT",
-      "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals."
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "published": "Tue, 29 Dec 2026 17:58:28 +0000",
+      "summary": "<p>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.</p>\n<p>The post <a href=\"https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/\">Google Working to Identify Hacker Who Stole Gemini"
     },
     {
       "source": "SecurityWeek",
@@ -263,44 +273,34 @@
       "summary": "<p>A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.</p>\n<p>The post <a href=\"https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/\">Red Hat Investigating Ansible Galaxy"
     },
     {
-      "source": "SecurityWeek",
+      "source": "The Record (Recorded Future News)",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "published": "Tue, 29 Dec 2026 10:50:00 +0000",
-      "summary": "<p>An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data.</p>\n<p>The post <a href=\"https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/\">Citrix Cloud Service Hacked via Known Apache Vuln"
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "published": "Tue, 29 Dec 2026 21:19:00 GMT",
+      "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”"
     },
     {
       "source": "The Record (Recorded Future News)",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Citrix says breach exposed customers’ device management credentials",
-      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
-      "published": "Tue, 29 Dec 2026 13:30:00 GMT",
-      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops."
+      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+      "url": "https://therecord.media/playstation-privacy-policy-ai",
+      "published": "Tue, 29 Dec 2026 19:45:00 GMT",
+      "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence."
     },
     {
       "source": "The Record (Recorded Future News)",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-      "published": "Tue, 29 Dec 2026 13:27:00 GMT",
-      "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its"
-    },
-    {
-      "source": "The Record (Recorded Future News)",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
-      "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
-      "published": "Tue, 29 Dec 2026 13:00:00 GMT",
-      "summary": "Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine."
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "url": "https://therecord.media/starlink-hack-vienna-students",
+      "published": "Tue, 29 Dec 2026 16:45:00 GMT",
+      "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX."
     },
     {
       "source": "CERT-FR - Alertes",
@@ -367,30 +367,30 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "High",
-      "title": "2026, l'année des véritables débuts de l'inférence locale",
-      "url": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
-      "published": "Mon, 28 Dec 2026 12:17:00 GMT",
-      "summary": "<p>Le premier semestre 2026 a été notamment marqué par plusieurs évènements remarqués, et remarquables, dans le domaine de l'intelligence artificielle générative sur le <em>endpoint</em>, comprendre : sur le terminal, qu'il s'agisse d'un smartphone, d'une machine de bureau ou d'u"
+      "title": "Lorsque la réponse à incident est débordée, il faut un plan B",
+      "url": "https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B",
+      "published": "Tue, 29 Dec 2026 12:52:00 GMT",
+      "summary": "<p>Un prestataire de services de réponse aux incidents peut respecter ses obligations contractuelles tout en laissant l’équipe informatique d’une entreprise gérer les premières heures d’une cyberattaque par elle-même. Pour les responsables informatiques, cela signifie comprendre "
     },
     {
       "source": "LeMagIT",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "High",
-      "title": "SecNumCloud : France 2030 met 75 millions € pour développer les services d’IA « de confiance »",
-      "url": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
-      "published": "Mon, 28 Dec 2026 08:55:00 GMT",
-      "summary": "<p>L’État va financer à hauteur de 75&nbsp;millions d’euros l’enrichissement des <a href=\"https://www.lemagit.fr/actualites/366645370/SecNumCloud-premier-bilan-10-ans-apres-la-sortie-du-referentiel-de-securite-francais\">services cloud qualifiés SecNumCloud</a> et le développement"
+      "title": "Développer avec des agents d’IA : sept niveaux de maturité",
+      "url": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
+      "published": "Tue, 29 Dec 2026 10:04:00 GMT",
+      "summary": "<p>Un agent peut écrire une fonctionnalité, la tester et la déclarer prête. Encore faut-il savoir ce que ses tests ont prouvé. Du premier code suggéré au pilotage d’agents, les équipes de développement franchissent sept niveaux de maturité, chacun avec ses erreurs typiques et un "
     },
     {
       "source": "LeMagIT",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "High",
-      "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
-      "url": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
-      "published": "Thu, 24 Dec 2026 11:20:00 GMT",
-      "summary": "<p>Analytique, Lakehouse, entraînement, inférence, etc. Au-dessus de sa plateforme de stockage, VAST Data multiplie les options. Et voilà maintenant qu’arrive DataEnclave. Cette solution est présentée comme un moyen de protéger à la fois les données entreprises et les modèles pro"
+      "title": "Les éditeurs tiennent leurs prix, les ESN plient",
+      "url": "https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient",
+      "published": "Tue, 29 Dec 2026 09:16:00 GMT",
+      "summary": "<p>Le marché français du numérique devrait croître de 3,5&nbsp;% en 2026 pour atteindre 73,7&nbsp;milliards&nbsp;€. C’est ce qu’estime <a href=\"https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais\">l’Observatoire semestriel de Nume"
     },
     {
       "source": "Journal du Hacker",
@@ -427,60 +427,60 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
-      "published": "Tue, 29 Dec 2026 14:00:00 GMT",
-      "summary": "L'accélération des cyberattaques assistées par l'IA impose aux entreprises de raccourcir leurs délais d'intervention et de maintenir leurs capacités de réponse pendant les congés. Dans deux entretiens accordés à LMI, Benoît Grunemwald, expert en cybersécurité chez ESET, et Pascal"
+      "title": "Google confirme le vol de code de deux modèles Gemini 4",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+      "published": "Tue, 29 Dec 2026 16:07:58 GMT",
+      "summary": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification d’un salarié. Le fournisseur américain ne précise pas si les poids des deux modèles d’IA ont également été dérob"
     },
     {
       "source": "Le Monde Informatique",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
-      "published": "Tue, 29 Dec 2026 12:10:15 GMT",
-      "summary": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un entretien accordé au Monde Informatique, Jeanne Heuré, vice-présidente chez Capgemini Invent, en charge des ac"
+      "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+      "published": "Tue, 29 Dec 2026 14:56:49 GMT",
+      "summary": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage d'une plateforme documentaire externe."
     },
     {
       "source": "Le Monde Informatique",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
-      "published": "Tue, 29 Dec 2026 11:32:24 GMT",
-      "summary": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs. Anthropic affirme avoir expérimenté ce mécanisme pour lutter contre les fermes de comptes et la revente d'accè"
+      "title": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
+      "published": "Tue, 29 Dec 2026 14:45:00 GMT",
+      "summary": "Selon les chercheurs de Lava, l'exploitation d'une faille zero-day dans le processus d'importation des collections Ansible a exposé des identifiants AWS et des jetons d'accès GitHub. Les entreprises sont invitées à contrôler l'intégrité des composants téléchargés depuis le 7 déce"
     },
     {
       "source": "Next (next.ink)",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "☕️ Gmail fait une croix sur Gmailify et la récupération des courriels par POP",
-      "url": "https://next.ink/brief-article/gmail-fait-une-croix-sur-gmailify-et-la-recuperation-des-courriels-par-pop/",
-      "published": "Tue, 29 Dec 2026 14:15:46 +0000",
-      "summary": "La résolution de Gmail pour la nouvelle année : une cure de minceur. Deux fonctions vont en effet disparaitre en janvier, qui permettaient aux utilisateurs d’organiser et de recevoir les messages provenant d’autres fournisseurs. La première est Gmailify, qui devait déjà faire ses"
+      "title": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
+      "url": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/",
+      "published": "Tue, 29 Dec 2026 16:24:57 +0000",
+      "summary": "Les salariés grévistes du datacenter OVHcloud de Gravelines et leurs représentants syndicaux se donnent rendez-vous le 4 janvier pour décider des suites à donner au mouvement, entré mardi dans son 20e jour de grève. Alors que les discussions sont au point mort, ils dénoncent l’at"
     },
     {
       "source": "Next (next.ink)",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "En santé, la propension des LLM à approuver les positions de l’utilisateur est dangereuse",
-      "url": "https://next.ink/275885/en-sante-la-propension-des-llm-a-approuver-les-positions-de-lutilisateur-est-dangereuse/",
-      "published": "Tue, 29 Dec 2026 13:01:44 +0000",
-      "summary": "Lorsqu’un LLM est utilisé dans une conversation sur la santé face à un utilisateur récalcitrant aux conseils de santé, les réponses qu’il génère tendent à approuver, petit à petit, les positions de l’utilisateur et ainsi le conforter dans une situation dangereuse pour sa santé. U"
+      "title": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
+      "url": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/",
+      "published": "Tue, 29 Dec 2026 16:11:31 +0000",
+      "summary": "En pleine pénurie de mémoire vive, les puces du chinois CXMT ont de quoi intéresser les constructeurs occidentaux, à commencer par Apple. Le Pentagone vient justement de retirer le fabricant de sa liste noire. La mémoire vive du fabricant chinois CXMT (ChangXin Memory Technologie"
     },
     {
       "source": "Next (next.ink)",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Citrix alerte sur un piratage de son service de gestion des terminaux",
-      "url": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
-      "published": "Tue, 29 Dec 2026 10:58:51 +0000",
-      "summary": "Citrix informe avoir été victime d’un piratage le 24 décembre dernier. L’attaquant a réussi à accéder à des données client issues de Citrix Endpoint Management (CEM), son service de gestion des terminaux. L’entreprise indique avoir comblé la faille exploitée pour l’intrusion, mai"
+      "title": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+      "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+      "published": "Tue, 29 Dec 2026 15:25:11 +0000",
+      "summary": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se procurer des copies "
     },
     {
       "source": "Silicon.fr",
@@ -571,6 +571,36 @@
       "url": "https://entra.news/p/entra-news-180-this-week-in-microsoft",
       "published": "Sun, 20 Dec 2026 23:02:51 GMT",
       "summary": "👋 Hi, Merill and Joshua here with this week’s roundup of the latest news on Microsoft Entra from around the globe 🌍."
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Microsoft Defender: From 30 to 90 Days of Included Data Retention with ISOC",
+      "url": "https://jeffreyappel.nl/microsoft-defender-from-30-to-90-days-of-included-data-retention-with-isoc/",
+      "published": "Mon, 30 Nov 2026 19:57:36 +0000",
+      "summary": "<p>Microsoft has quietly made one of the most useful changes to Defender XDR in a long time: 90 days of Advanced Hunting data retention, included in your existing eligible license. TL;DR: Microsoft is extending included Defender XDR data retention from...</p>\n<p>Het bericht <a hr"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Defender Monthly News – November 2026",
+      "url": "https://jeffreyappel.nl/defender-monthly-news-november-2026/",
+      "published": "Wed, 25 Nov 2026 12:14:34 +0000",
+      "summary": "<p>Ignite 2026 just changed where your SOC lives. Sentinel customers can now opt in to ISOC in Microsoft Defender. Microsoft Perception is generally available, with AI agents that triage, investigate and write detections for you. And Sentinel in the Azure...</p>\n<p>Het bericht <a"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "CIS Benchmark Auditing in Microsoft Intune Explained",
+      "url": "https://jeffreyappel.nl/cis-benchmark-auditing-in-microsoft-intune-explained/",
+      "published": "Tue, 24 Nov 2026 11:13:51 +0000",
+      "summary": "<p>Intune shows a policy as applied. But does the device actually meet the CIS benchmark? Until now, Intune couldn’t answer that question on its own. That changes with the CIS Microsoft Intune for Windows 11 Benchmark (Audit Only) baseline. It...</p>\n<p>Het bericht <a href=\"https"
     },
     {
       "source": "Tech Community - Defender XDR",
@@ -697,30 +727,30 @@
       "category": "Microsoft ecosystem",
       "language": "EN",
       "priority": "Medium",
+      "title": "[CrowdstrikeAuditEvents] - new connector (#16087)",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/88d63ba05778227acd0a1831b6aa5446ba3de892",
+      "published": "2026-12-29T18:06:46Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">[CrowdstrikeAuditEvents] - new connector (#16087)\n\nCo-authored-by: Srikar Shastry <Srikar.Sistla@microsoft.com></pre>"
+    },
+    {
+      "source": "Azure-Sentinel GitHub repo",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Fixed Box CCF Add connection template validation (#16086)",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/475bff0a09e36cdb82c31e431d1e6605c9d9372c",
+      "published": "2026-12-29T17:37:39Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Fixed Box CCF Add connection template validation (#16086)\n\nCo-authored-by: Bhagya lakshmi Kukula <v-bhk@microsoft.com></pre>"
+    },
+    {
+      "source": "Azure-Sentinel GitHub repo",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
       "title": "Merge pull request #16016 from Azure/v-sabiraj-azurefirewalldesc",
       "url": "https://github.com/Azure/Azure-Sentinel/commit/21a2eb28c11d980c93560ffe847a2516fcc75332",
       "published": "2026-12-29T09:45:23Z",
       "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #16016 from Azure/v-sabiraj-azurefirewalldesc\n\nUpdated workbook descriptions for Azure Firewall Workbooks</pre>"
-    },
-    {
-      "source": "Azure-Sentinel GitHub repo",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "Align GCP DNS and IAM Defender workbook installation IDs and package …",
-      "url": "https://github.com/Azure/Azure-Sentinel/commit/c35ae2b9e38a06b6d7b17062032754b0607da530",
-      "published": "2026-12-28T21:45:04Z",
-      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Align GCP DNS and IAM Defender workbook installation IDs and package 3.2.3 (#16074)\n\nKeep the existing content IDs, declare IAM workbook prerequisites, and rebuild the V3.1 templates and ZIPs.\n\nCo-authored-by: Copilot App <22355621"
-    },
-    {
-      "source": "Azure-Sentinel GitHub repo",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "[GCP] Audit Logs and GKE onboarding — V3.1 packaging follow-up (#15992)",
-      "url": "https://github.com/Azure/Azure-Sentinel/commit/5cd2472e27545a222bcba9829f0c156440187396",
-      "published": "2026-12-28T21:44:18Z",
-      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">[GCP] Audit Logs and GKE onboarding — V3.1 packaging follow-up (#15992)\n\n* Clarify Audit Logs and GKE Pub/Sub connector onboarding\n\nPreserve the authored V3.1 solution guidance and GKE DCR routing documentation for a separate revie"
     },
     {
       "source": "Tech Community - Defender for Cloud",
@@ -1267,6 +1297,16 @@
       "category": "Vendor research (FR)",
       "language": "FR",
       "priority": "Low",
+      "title": "2027 will be unpredictable. Here's what we predict anyway",
+      "url": "https://filigran.io/blog/2027-cybersecurity-predictions",
+      "published": "Tue, 29 Dec 2026 19:18:13 GMT",
+      "summary": "Seven Filigran voices make specific 2027 cybersecurity predictions: AI agents, proof over lists, readiness, and vendor consolidation."
+    },
+    {
+      "source": "Filigran (OpenCTI)",
+      "category": "Vendor research (FR)",
+      "language": "FR",
+      "priority": "Low",
       "title": "Secure by design: deploying remote OpenCTI connectors",
       "url": "https://filigran.io/blog/secure-by-design-deploying-remote-opencti-connectors",
       "published": "Wed, 16 Dec 2026 13:51:31 GMT",
@@ -1281,16 +1321,6 @@
       "url": "https://filigran.io/blog/threat-intelligence-is-worth-what-it-changes",
       "published": "Thu, 10 Dec 2026 14:23:00 GMT",
       "summary": "JP Salles explains how to measure the ROI of threat intelligence by the decisions it drives, for CTI teams and the leaders who fund them."
-    },
-    {
-      "source": "Filigran (OpenCTI)",
-      "category": "Vendor research (FR)",
-      "language": "FR",
-      "priority": "Low",
-      "title": "How to plan and prove your post-quantum cryptography migration",
-      "url": "https://filigran.io/blog/how-to-plan-and-prove-your-post-quantum-cryptography-migration",
-      "published": "Mon, 07 Dec 2026 16:16:58 GMT",
-      "summary": "The NSA and Chrome just moved the deadline. Here's how to plan your post-quantum cryptography migration and prove each system has moved."
     },
     {
       "source": "Quarkslab Blog",
@@ -1327,50 +1357,50 @@
       "category": "Government & standards",
       "language": "EN",
       "priority": "High",
+      "title": "CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability (Validator Nu.Validator)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "published": "2026-12-29",
+      "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user r"
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (pluginsGLPI GenericObject)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "published": "2026-12-29",
+      "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution"
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (GLPI Project / Teclib GLPI)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "published": "2026-12-29",
+      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing s"
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability (CAREL boss Supervisors)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "published": "2026-12-29",
+      "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose sup"
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
       "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (SonicWall SMA1000 Appliances)",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
       "published": "2026-12-28",
       "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-releva"
-    },
-    {
-      "source": "CISA Known Exploited Vulnerabilities",
-      "category": "Government & standards",
-      "language": "EN",
-      "priority": "High",
-      "title": "CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability (Six Apart Movable Type)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
-      "published": "2026-12-28",
-      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code."
-    },
-    {
-      "source": "CISA Known Exploited Vulnerabilities",
-      "category": "Government & standards",
-      "language": "EN",
-      "priority": "High",
-      "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (Rocket Software Rocket Terminal Emulator)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
-      "published": "2026-12-28",
-      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any "
-    },
-    {
-      "source": "CISA Known Exploited Vulnerabilities",
-      "category": "Government & standards",
-      "language": "EN",
-      "priority": "High",
-      "title": "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (Quantum CatDV)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-      "published": "2026-12-23",
-      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network."
-    },
-    {
-      "source": "CISA Known Exploited Vulnerabilities",
-      "category": "Government & standards",
-      "language": "EN",
-      "priority": "High",
-      "title": "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (Quantum CatDV)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-      "published": "2026-12-23",
-      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application."
     }
   ]
 }
