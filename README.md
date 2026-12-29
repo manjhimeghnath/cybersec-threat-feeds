@@ -1,7 +1,7 @@
 <!-- FEED:START -->
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-29 01:23 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-29 14:16 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
@@ -38,11 +38,11 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
-| `EN` | 🔴 High | [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/) | BleepingComputer |
-| `EN` | 🔴 High | [Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/) | BleepingComputer |
-| `EN` | 🔴 High | [HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) | BleepingComputer |
+| `EN` | 🔴 High | [Red Hat takes Ansible Galaxy offline following security breach](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/) | BleepingComputer |
+| `EN` | 🔴 High | [Microsoft Defender fails to block malicious sites on iPhones](https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/) | BleepingComputer |
+| `EN` | 🔴 High | [CISA confirms SonicWall auth bypass now exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/) | BleepingComputer |
+| `EN` | 🔴 High | [Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33658) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [Wireshark 5.0.1 Released, (Sun, Dec 27th)](https://isc.sans.edu/diary/rss/33656) | SANS Internet Storm Center |
-| `EN` | 🔴 High | [Wireshark's Distribution Feature, (Fri, Dec 25th)](https://isc.sans.edu/diary/rss/33654) | SANS Internet Storm Center |
 
 ### ![Institutions (FR)](https://img.shields.io/badge/Institutions%20(FR)-1E3A8A?style=for-the-badge&labelColor=0F172A)
 
@@ -59,7 +59,7 @@
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
 | `FR` | 🔴 High | [2026, l'année des véritables débuts de l'inférence locale](https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale) | LeMagIT |
-| `FR` | 🔴 High | [SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »](https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA) | LeMagIT |
+| `FR` | 🔴 High | [SecNumCloud : France 2030 met 75 millions € pour développer les services d’IA « de confiance »](https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA) | LeMagIT |
 | `FR` | 🔴 High | [DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM](https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM) | LeMagIT |
 | `FR` | 🟠 Medium | [Clé GPG sur YubiKey : rotation hors ligne avec Tails](https://maelgangloff.fr/blog/fr/rotation-cle-gpg-ceremonie-yubikey/) | Journal du Hacker |
 | `FR` | 🟠 Medium | [Side channel attack : comment une puce trahit ses secrets sans être piratée](https://dunalis.fr/blog/side-channel-attack-canal-auxiliaire) | Journal du Hacker |
