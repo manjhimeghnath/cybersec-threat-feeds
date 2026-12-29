@@ -1,17 +1,17 @@
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-28 15:10 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-29 01:23 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `EN` | 🔴 High | [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
 | `EN` | 🔴 High | [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
 | `EN` | 🔴 High | [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
-| `EN` | 🔴 High | [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
-| `EN` | 🔴 High | [CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (Quantum CatDV)](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | CISA Known Exploited Vulnerabilities |
-| `EN` | 🔴 High | [CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (Quantum CatDV)](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | CISA Known Exploited Vulnerabilities |
+| `EN` | 🔴 High | [CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (SonicWall SMA1000 Appliances)](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | CISA Known Exploited Vulnerabilities |
+| `EN` | 🔴 High | [CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability (Six Apart Movable Type)](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | CISA Known Exploited Vulnerabilities |
 
 ### ![Microsoft ecosystem](https://img.shields.io/badge/Microsoft%20ecosystem-0284C7?style=for-the-badge&labelColor=0F172A)
 
@@ -20,8 +20,8 @@
 | `EN` | 🔴 High | [Behind the prompts: What agentic attackers’ own conversations reveal](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/) | Microsoft Security Blog |
 | `EN` | 🔴 High | [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) | Microsoft Security Blog |
 | `EN` | 🔴 High | [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/) | Microsoft Security Blog |
-| `EN` | 🟠 Medium | [[Launched] Generally Available: Vector data type support in mssql-python](https://azure.microsoft.com/updates?id=583697) | Azure Updates |
-| `EN` | 🟠 Medium | [[Launched] Generally Available: Vector data type support in tedious for Node.js](https://azure.microsoft.com/updates?id=583702) | Azure Updates |
+| `EN` | 🟠 Medium | [[Launched] Generally Available: IPv6 support for Application Gateway WAF](https://azure.microsoft.com/updates?id=573861) | Azure Updates |
+| `EN` | 🟠 Medium | [[In preview] Public Preview: One click upgrade to Hyperscale](https://azure.microsoft.com/updates?id=583246) | Azure Updates |
 
 ### ![Threat intel & research](https://img.shields.io/badge/Threat%20intel%20%26%20research-4338CA?style=for-the-badge&labelColor=0F172A)
 
@@ -30,16 +30,16 @@
 | `EN` | 🔴 High | [Pour one out for our incident response friends](https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/) | Cisco Talos |
 | `EN` | 🔴 High | [Bridging PR and cyber research with Blake Thompson Heuer](https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/) | Cisco Talos |
 | `EN` | 🔴 High | [Microsoft Releases Update to Address CVE-2026-105519](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/) | Cisco Talos |
-| `EN` | 🔴 High | [Abuse with RMMs: The Needle in a Haystack](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) | Palo Alto Unit 42 |
+| `EN` | 🔴 High | [Abuse With RMMs: The Needle in a Haystack](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) | Palo Alto Unit 42 |
 | `EN` | 🔴 High | [2026 Wrapped: Unit 42 Insights Edition](https://unit42.paloaltonetworks.com/2026-insights-wrapped/) | Palo Alto Unit 42 |
 
 ### ![News & awareness](https://img.shields.io/badge/News%20%26%20awareness-0F766E?style=for-the-badge&labelColor=1E293B)
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
-| `EN` | 🔴 High | [Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/) | BleepingComputer |
-| `EN` | 🔴 High | [Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/) | BleepingComputer |
-| `EN` | 🔴 High | [Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/) | BleepingComputer |
+| `EN` | 🔴 High | [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/) | BleepingComputer |
+| `EN` | 🔴 High | [Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/) | BleepingComputer |
+| `EN` | 🔴 High | [HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) | BleepingComputer |
 | `EN` | 🔴 High | [Wireshark 5.0.1 Released, (Sun, Dec 27th)](https://isc.sans.edu/diary/rss/33656) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [Wireshark's Distribution Feature, (Fri, Dec 25th)](https://isc.sans.edu/diary/rss/33654) | SANS Internet Storm Center |
 
@@ -57,9 +57,9 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `FR` | 🔴 High | [2026, l'année des véritables débuts de l'inférence locale](https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale) | LeMagIT |
 | `FR` | 🔴 High | [SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »](https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA) | LeMagIT |
 | `FR` | 🔴 High | [DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM](https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM) | LeMagIT |
-| `FR` | 🔴 High | [IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027](https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027) | LeMagIT |
 | `FR` | 🟠 Medium | [Clé GPG sur YubiKey : rotation hors ligne avec Tails](https://maelgangloff.fr/blog/fr/rotation-cle-gpg-ceremonie-yubikey/) | Journal du Hacker |
 | `FR` | 🟠 Medium | [Side channel attack : comment une puce trahit ses secrets sans être piratée](https://dunalis.fr/blog/side-channel-attack-canal-auxiliaire) | Journal du Hacker |
 

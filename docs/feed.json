@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-28T15:10:56.057399+00:00",
-  "count": 137,
+  "updated_at": "2026-12-29T01:23:25.575947+00:00",
+  "count": 140,
   "items": [
+    {
+      "source": "CISA Cybersecurity Advisories",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "published": "Mon, 28 Dec 26 12:00:00 +0000",
+      "summary": "<p class=\"text-align-justify\">CISA has added three new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p>\n<ul type=\"disc\">\n<li><a href=\"http"
+    },
     {
       "source": "CISA Cybersecurity Advisories",
       "category": "Government & standards",
@@ -21,16 +31,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "published": "Tue, 22 Dec 26 12:00:00 +0000",
       "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added two new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<"
-    },
-    {
-      "source": "CISA Cybersecurity Advisories",
-      "category": "Government & standards",
-      "language": "EN",
-      "priority": "High",
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "published": "Fri, 18 Dec 26 12:00:00 +0000",
-      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added 10 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<l"
     },
     {
       "source": "Microsoft Security Blog",
@@ -67,30 +67,30 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "published": "Mon, 28 Dec 2026 09:39:18 -0500",
-      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]"
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "published": "Mon, 28 Dec 2026 17:51:08 -0500",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]"
     },
     {
       "source": "BleepingComputer",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "published": "Mon, 28 Dec 2026 08:28:56 -0500",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]"
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "published": "Mon, 28 Dec 2026 16:37:41 -0500",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]"
     },
     {
       "source": "BleepingComputer",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "published": "Mon, 28 Dec 2026 07:23:41 -0500",
-      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]"
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "published": "Mon, 28 Dec 2026 14:59:35 -0500",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]"
     },
     {
       "source": "SANS Internet Storm Center",
@@ -127,30 +127,50 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "published": "Mon, 28 Dec 2026 11:16:55 +0530",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, publ"
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "published": "Mon, 28 Dec 2026 22:30:39 +0530",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers"
     },
     {
       "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "published": "Mon, 28 Dec 2026 10:04:56 +0530",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on t"
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "published": "Mon, 28 Dec 2026 21:57:40 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.\n\nThe activity, detailed"
     },
     {
       "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "published": "Mon, 28 Dec 2026 09:46:20 +0530",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw o"
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "published": "Mon, 28 Dec 2026 21:39:24 +0530",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe incident, which took place on December 24, 2026, involved backdoored versions 1.1."
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "[Launched] Generally Available: IPv6 support for Application Gateway WAF",
+      "url": "https://azure.microsoft.com/updates?id=573861",
+      "published": "Mon, 05 Oct 2026 17:41:41 Z",
+      "summary": "Pv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+      "url": "https://azure.microsoft.com/updates?id=583246",
+      "published": "Mon, 28 Dec 2026 16:59:02 Z",
+      "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine"
     },
     {
       "source": "Azure Updates",
@@ -163,24 +183,14 @@
       "summary": "mssql-python 1.20.0 adds native support for the SQL Server\nvector data type, including float32 and float16 vectors, bulk copy, and Arrow.\nPython applications can read and write embeddings natively instead of as JSON\nstrings, giving them the foundation for"
     },
     {
-      "source": "Azure Updates",
-      "category": "Microsoft ecosystem",
+      "source": "CyberScoop",
+      "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
-      "url": "https://azure.microsoft.com/updates?id=583702",
-      "published": "Mon, 21 Dec 2026 17:58:24 Z",
-      "summary": "The tedious driver for Node.js now supports the SQL Server\nvector data type. Applications can send vector parameters and read vector\ncolumns natively, giving Node.js and TypeScript libraries the foundation to\nsupport vector search on Azure SQL Database an"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
-      "url": "https://azure.microsoft.com/updates?id=583590",
-      "published": "Fri, 18 Dec 2026 18:22:05 Z",
-      "summary": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers can"
+      "title": "Google is putting crypto-cracking guardrails on Gemini",
+      "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+      "published": "Mon, 28 Dec 2026 16:59:13 +0000",
+      "summary": "<p>Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. </p>\n<p>The post <a href=\"https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/\">Google is putting crypto-cracking guardrails on "
     },
     {
       "source": "CyberScoop",
@@ -203,14 +213,24 @@
       "summary": "<p>The long-awaited document was signed off by Secretary of Defense Pete Hegseth.</p>\n<p>The post <a href=\"https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/\">Pentagon unveils new cyber strategy that highlights AI threats and opportunities</a> app"
     },
     {
-      "source": "CyberScoop",
+      "source": "Dark Reading",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
-      "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
-      "published": "Thu, 24 Dec 2026 14:56:44 +0000",
-      "summary": "<p>The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.</p>\n<p>The post <a href=\"https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/\">Trump’s AI task force tells agencies t"
+      "title": "A Tour of Hacktivism in the United States",
+      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "published": "Mon, 28 Dec 2026 14:30:00 GMT",
+      "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it."
+    },
+    {
+      "source": "Dark Reading",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "published": "Mon, 28 Dec 2026 14:00:00 GMT",
+      "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals."
     },
     {
       "source": "Dark Reading",
@@ -221,26 +241,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
       "published": "Thu, 24 Dec 2026 14:30:00 GMT",
       "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do."
-    },
-    {
-      "source": "Dark Reading",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-      "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-      "published": "Thu, 24 Dec 2026 14:00:33 GMT",
-      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate."
-    },
-    {
-      "source": "Dark Reading",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-      "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-      "published": "Wed, 23 Dec 2026 22:51:14 GMT",
-      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
     },
     {
       "source": "SecurityWeek",
@@ -277,30 +277,30 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
-      "published": "Mon, 28 Dec 2026 14:45:00 GMT",
-      "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident."
+      "title": "University of Arizona delays classes after cyberattack",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai",
+      "published": "Mon, 28 Dec 2026 19:15:00 GMT",
+      "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes."
     },
     {
       "source": "The Record (Recorded Future News)",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
-      "url": "https://therecord.media/krakow-poland-cyberattack-outages",
-      "published": "Mon, 28 Dec 2026 13:00:00 GMT",
-      "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services."
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "published": "Mon, 28 Dec 2026 18:59:00 GMT",
+      "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach."
     },
     {
       "source": "The Record (Recorded Future News)",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-      "published": "Thu, 24 Dec 2026 15:00:00 GMT",
-      "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states."
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "published": "Mon, 28 Dec 2026 17:15:00 GMT",
+      "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees."
     },
     {
       "source": "CERT-FR - Alertes",
@@ -367,6 +367,16 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "High",
+      "title": "2026, l'année des véritables débuts de l'inférence locale",
+      "url": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
+      "published": "Mon, 28 Dec 2026 12:17:00 GMT",
+      "summary": "<p>Le premier semestre 2026 a été notamment marqué par plusieurs évènements remarqués, et remarquables, dans le domaine de l'intelligence artificielle générative sur le <em>endpoint</em>, comprendre : sur le terminal, qu'il s'agisse d'un smartphone, d'une machine de bureau ou d'u"
+    },
+    {
+      "source": "LeMagIT",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "High",
       "title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
       "url": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
       "published": "Mon, 28 Dec 2026 08:55:00 GMT",
@@ -381,16 +391,6 @@
       "url": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
       "published": "Thu, 24 Dec 2026 11:20:00 GMT",
       "summary": "<p>Analytique, Lakehouse, entraînement, inférence, etc. Au-dessus de sa plateforme de stockage, VAST Data multiplie les options. Et voilà maintenant qu’arrive DataEnclave. Cette solution est présentée comme un moyen de protéger à la fois les données entreprises et les modèles pro"
-    },
-    {
-      "source": "LeMagIT",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "High",
-      "title": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
-      "url": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
-      "published": "Thu, 24 Dec 2026 10:09:00 GMT",
-      "summary": "<p>Une certification non pas pour mesurer la sobriété énergétique d'une IA, mais pour ce qu'elle apporte à la société. L'agence Lucie, spécialisée dans la labellisation de la responsabilité sociétale des entreprises (RSE), prépare une certification « IA soutenable ». Celle-ci, qu"
     },
     {
       "source": "Journal du Hacker",
@@ -427,6 +427,16 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
+      "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+      "published": "Mon, 28 Dec 2026 15:18:04 GMT",
+      "summary": "Le prestataire informatique français XEFI fait l'objet d'une revendication de cyberattaque par un nouveau groupe cybercriminel baptisé WASP. La société XEFI Grand Lyon SAS figure sur son site de divulgation de données, avec un compte à rebours avant une éventuelle publication."
+    },
+    {
+      "source": "Le Monde Informatique",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
       "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
       "published": "Mon, 28 Dec 2026 14:32:02 GMT",
@@ -443,44 +453,34 @@
       "summary": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard »."
     },
     {
-      "source": "Le Monde Informatique",
+      "source": "Next (next.ink)",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
-      "published": "Mon, 28 Dec 2026 14:12:00 GMT",
-      "summary": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à l'interconnexion des SI. En Suisse, la Vaudoise"
+      "title": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
+      "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+      "published": "Mon, 28 Dec 2026 20:28:14 +0000",
+      "summary": "Arrêtez nous si vous avez déjà lu ou entendu ça quelque part : le ministère de l’Économie a de nouveau été la cible d’une intrusion qui a débouché sur un vol de données, rapporte l’AFP (via Le Monde). Bercy a révélé ce lundi 28 décembre qu’une attaque avait été perpétrée dans la "
     },
     {
       "source": "Next (next.ink)",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »",
-      "url": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/",
-      "published": "Mon, 28 Dec 2026 14:23:39 +0000",
-      "summary": "Meta a bien conscience que les réponses générées par l’IA risquent de détourner les internautes des sites web ayant servi à entraîner ses modèles. Des échanges internes rendus publics à la faveur d’une procédure judiciaire montrent aussi que le groupe n’avait guère intérêt à leur"
+      "title": "Anthropic collectait des données de configuration de certains ordinateurs via Claude",
+      "url": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
+      "published": "Mon, 28 Dec 2026 16:03:00 +0000",
+      "summary": "Un développeur chinois a découvert, en faisant de la rétro-ingénierie sur Claude, qu‘Anthropic avait introduit un module capable de récupérer de nombreuses données sur le système sur lequel il est installé. Après confirmation de son utilisation pour des tests, l’entreprise a supp"
     },
     {
       "source": "Next (next.ink)",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Des fabricants de consoles rétro épinglés pour leur recours à des puces mémoire Flash usagées",
-      "url": "https://next.ink/275753/des-fabricants-de-consoles-retro-epingles-pour-leur-recours-a-des-puces-memoire-flash-usagees/",
-      "published": "Mon, 28 Dec 2026 13:26:34 +0000",
-      "summary": "Des acquéreurs de consoles rétro portables commercialisées par les marques Anbernic et Mangmi ont découvert que leurs appareils, pourtant récents, embarquaient des puces mémoire vieilles de plusieurs années, et parfois associées à des taux d’usure importants. Des symptômes qui la"
-    },
-    {
-      "source": "Next (next.ink)",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "L’éditeur scientifique Springer Nature inaccessible depuis 4 jours après un incident cyber",
-      "url": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/",
-      "published": "Mon, 28 Dec 2026 11:05:26 +0000",
-      "summary": "Springer Nature, l’un des plus gros éditeurs scientifiques, a été touché par un « incident de cybersécurité ». Depuis le 24 décembre dernier, aucun article publié chez cet éditeur n’est accessible en ligne. Les outils d’édition, de relecture par les pairs et de publication de l’é"
+      "title": "☕️ Un remaster pour le fond d’écran de Windows XP, sans IA ni réunion interminable",
+      "url": "https://next.ink/brief-article/un-remaster-pour-le-fond-decran-de-windows-xp-sans-ia-ni-reunion-interminable/",
+      "published": "Mon, 28 Dec 2026 15:36:11 +0000",
+      "summary": "« Bliss » est une des images les plus iconiques du petit monde PC : le fond d’écran de Windows XP a effectivement accompagné des millions d’utilisateurs pendant des années. Est-ce qu’il fallait pour autant une version modernisée ? Chacun jugera de la qualité de la composition réa"
     },
     {
       "source": "Silicon.fr",
@@ -571,6 +571,36 @@
       "url": "https://entra.news/p/everything-you-wanted-to-know-about",
       "published": "Mon, 14 Dec 2026 12:06:46 GMT",
       "summary": "Listen now (34 mins) | If I ask an AI agent for last quarter’s sales figures, why should it still have access to the data tomorrow?"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Microsoft Defender: From 30 to 90 Days of Included Data Retention with ISOC",
+      "url": "https://jeffreyappel.nl/microsoft-defender-from-30-to-90-days-of-included-data-retention-with-isoc/",
+      "published": "Mon, 30 Nov 2026 19:57:36 +0000",
+      "summary": "<p>Microsoft has quietly made one of the most useful changes to Defender XDR in a long time: 90 days of Advanced Hunting data retention, included in your existing eligible license. TL;DR: Microsoft is extending included Defender XDR data retention from...</p>\n<p>Het bericht <a hr"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Defender Monthly News – November 2026",
+      "url": "https://jeffreyappel.nl/defender-monthly-news-november-2026/",
+      "published": "Wed, 25 Nov 2026 12:14:34 +0000",
+      "summary": "<p>Ignite 2026 just changed where your SOC lives. Sentinel customers can now opt in to ISOC in Microsoft Defender. Microsoft Perception is generally available, with AI agents that triage, investigate and write detections for you. And Sentinel in the Azure...</p>\n<p>Het bericht <a"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "CIS Benchmark Auditing in Microsoft Intune Explained",
+      "url": "https://jeffreyappel.nl/cis-benchmark-auditing-in-microsoft-intune-explained/",
+      "published": "Tue, 24 Nov 2026 11:13:51 +0000",
+      "summary": "<p>Intune shows a policy as applied. But does the device actually meet the CIS benchmark? Until now, Intune couldn’t answer that question on its own. That changes with the CIS Microsoft Intune for Windows 11 Benchmark (Audit Only) baseline. It...</p>\n<p>Het bericht <a href=\"https"
     },
     {
       "source": "Tech Community - Defender XDR",
@@ -667,10 +697,10 @@
       "category": "Threat intel & research",
       "language": "EN",
       "priority": "High",
-      "title": "Abuse with RMMs: The Needle in a Haystack",
+      "title": "Abuse With RMMs: The Needle in a Haystack",
       "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
       "published": "Mon, 28 Dec 2026 15:00:14 +0000",
-      "summary": "<p>Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/\">Abuse with RMMs: The Needle in a Haysta"
+      "summary": "<p>Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/\">Abuse With RMMs: The Needle in a Haysta"
     },
     {
       "source": "Palo Alto Unit 42",
@@ -697,30 +727,30 @@
       "category": "Microsoft ecosystem",
       "language": "EN",
       "priority": "Medium",
+      "title": "Align GCP DNS and IAM Defender workbook installation IDs and package …",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/c35ae2b9e38a06b6d7b17062032754b0607da530",
+      "published": "2026-12-28T21:45:04Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Align GCP DNS and IAM Defender workbook installation IDs and package 3.2.3 (#16074)\n\nKeep the existing content IDs, declare IAM workbook prerequisites, and rebuild the V3.1 templates and ZIPs.\n\nCo-authored-by: Copilot App <22355621"
+    },
+    {
+      "source": "Azure-Sentinel GitHub repo",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "[GCP] Audit Logs and GKE onboarding — V3.1 packaging follow-up (#15992)",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/5cd2472e27545a222bcba9829f0c156440187396",
+      "published": "2026-12-28T21:44:18Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">[GCP] Audit Logs and GKE onboarding — V3.1 packaging follow-up (#15992)\n\n* Clarify Audit Logs and GKE Pub/Sub connector onboarding\n\nPreserve the authored V3.1 solution guidance and GKE DCR routing documentation for a separate revie"
+    },
+    {
+      "source": "Azure-Sentinel GitHub repo",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "Medium",
       "title": "[XDR toolkit] Share Defender workbook authoring and add opt-in worksp…",
       "url": "https://github.com/Azure/Azure-Sentinel/commit/88d56fb0c0f433b949809641be2a02ca253231d0",
       "published": "2026-12-28T14:01:15Z",
       "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">[XDR toolkit] Share Defender workbook authoring and add opt-in workspace selection (#16050)\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: e5657db3-2079-4c80-b22c-d297394f45b9</pre>"
-    },
-    {
-      "source": "Azure-Sentinel GitHub repo",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "Merge pull request #16065 from descambiado/fix-pim-activation-operati…",
-      "url": "https://github.com/Azure/Azure-Sentinel/commit/aa33951f93284a3692e9d55ee42c2b94d1f900a0",
-      "published": "2026-12-28T09:54:57Z",
-      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #16065 from descambiado/fix-pim-activation-operation-name\n\nFix PIM activation outside business hours hunting query: operation name and entity fields</pre>"
-    },
-    {
-      "source": "Azure-Sentinel GitHub repo",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "Merge pull request #16064 from descambiado/fix-guest-privileged-polic…",
-      "url": "https://github.com/Azure/Azure-Sentinel/commit/6a96c12e1dfe17d29a36ae946ccb4161241e0218",
-      "published": "2026-12-28T09:53:59Z",
-      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #16064 from descambiado/fix-guest-privileged-policy-operations\n\nFix guest privileged operation hunting query: join by object id and policy operation names</pre>"
     },
     {
       "source": "Tech Community - Defender for Cloud",
@@ -817,16 +847,6 @@
       "category": "Threat intel & research",
       "language": "EN",
       "priority": "Medium",
-      "title": "CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
-      "published": "Dec 28, 2026 00:00:00-0500",
-      "summary": ""
-    },
-    {
-      "source": "CrowdStrike Blog",
-      "category": "Threat intel & research",
-      "language": "EN",
-      "priority": "Medium",
       "title": "ARTEX Has Called In Your Access Debt",
       "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
       "published": "Dec 23, 2026 00:00:00-0500",
@@ -840,6 +860,16 @@
       "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
       "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
       "published": "Dec 18, 2026 00:00:00-0600",
+      "summary": ""
+    },
+    {
+      "source": "CrowdStrike Blog",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+      "published": "Dec 15, 2026 00:00:00-0600",
       "summary": ""
     },
     {
@@ -1327,6 +1357,36 @@
       "category": "Government & standards",
       "language": "EN",
       "priority": "High",
+      "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (SonicWall SMA1000 Appliances)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "published": "2026-12-28",
+      "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-releva"
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability (Six Apart Movable Type)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "published": "2026-12-28",
+      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code."
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
+      "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (Rocket Software Rocket Terminal Emulator)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+      "published": "2026-12-28",
+      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any "
+    },
+    {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "category": "Government & standards",
+      "language": "EN",
+      "priority": "High",
       "title": "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (Quantum CatDV)",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
       "published": "2026-12-23",
@@ -1341,36 +1401,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
       "published": "2026-12-23",
       "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application."
-    },
-    {
-      "source": "CISA Known Exploited Vulnerabilities",
-      "category": "Government & standards",
-      "language": "EN",
-      "priority": "High",
-      "title": "CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability (Six Apart Movable Type)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-      "published": "2026-12-23",
-      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request."
-    },
-    {
-      "source": "CISA Known Exploited Vulnerabilities",
-      "category": "Government & standards",
-      "language": "EN",
-      "priority": "High",
-      "title": "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability (Six Apart Movable Type)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-      "published": "2026-12-23",
-      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
-    },
-    {
-      "source": "CISA Known Exploited Vulnerabilities",
-      "category": "Government & standards",
-      "language": "EN",
-      "priority": "High",
-      "title": "CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability (ServiceNow ServiceNow AI Platform)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "published": "2026-12-22",
-      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance."
     }
   ]
 }
