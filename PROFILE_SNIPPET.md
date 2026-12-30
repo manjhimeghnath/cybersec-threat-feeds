@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-30 04:16 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-30 13:26 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
@@ -37,9 +37,9 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
-| `EN` | 🔴 High | [PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/) | BleepingComputer |
-| `EN` | 🔴 High | [Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/) | BleepingComputer |
-| `EN` | 🔴 High | [Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/) | BleepingComputer |
+| `EN` | 🔴 High | [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/) | BleepingComputer |
+| `EN` | 🔴 High | [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/) | BleepingComputer |
+| `EN` | 🔴 High | [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/) | BleepingComputer |
 | `EN` | 🔴 High | [ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33660) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33658) | SANS Internet Storm Center |
 
@@ -57,11 +57,11 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `FR` | 🔴 High | [Stockage : Swarmfile partage des fichiers géants sans téléchargement](https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement) | LeMagIT |
 | `FR` | 🔴 High | [Lorsque la réponse à incident est débordée, il faut un plan B](https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B) | LeMagIT |
 | `FR` | 🔴 High | [Développer avec des agents d’IA : sept niveaux de maturité](https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite) | LeMagIT |
-| `FR` | 🔴 High | [Les éditeurs tiennent leurs prix, les ESN plient](https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient) | LeMagIT |
-| `FR` | 🟠 Medium | [Clé GPG sur YubiKey : rotation hors ligne avec Tails](https://maelgangloff.fr/blog/fr/rotation-cle-gpg-ceremonie-yubikey/) | Journal du Hacker |
-| `FR` | 🟠 Medium | [Side channel attack : comment une puce trahit ses secrets sans être piratée](https://dunalis.fr/blog/side-channel-attack-canal-auxiliaire) | Journal du Hacker |
+| `FR` | 🟠 Medium | [jOOQ avec Kotlin et PostgreSQL : du SQL vérifié à la compilation](https://blog.nicolasgros.com/jooq-kotlin-postgresql) | Journal du Hacker |
+| `FR` | 🟠 Medium | [13 h 30 pour patcher NemesIIS et PHP 8.6.1 - QDNLD #194](https://go.itanea.fr/nl194) | Journal du Hacker |
 
 ### ![Vendor research (FR)](https://img.shields.io/badge/Vendor%20research%20(FR)-3730A3?style=for-the-badge&labelColor=0F172A)
 

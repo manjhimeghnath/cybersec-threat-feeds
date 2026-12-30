@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T04:16:00.982965+00:00",
-  "count": 134,
+  "updated_at": "2026-12-30T13:26:53.922260+00:00",
+  "count": 137,
   "items": [
     {
       "source": "CISA Cybersecurity Advisories",
@@ -67,30 +67,30 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "published": "Tue, 29 Dec 2026 15:36:45 -0500",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "published": "Wed, 30 Dec 2026 08:10:18 -0500",
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]"
     },
     {
       "source": "BleepingComputer",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "published": "Tue, 29 Dec 2026 14:17:32 -0500",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "published": "Wed, 30 Dec 2026 07:51:52 -0500",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]"
     },
     {
       "source": "BleepingComputer",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "published": "Tue, 29 Dec 2026 11:32:43 -0500",
-      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "published": "Wed, 30 Dec 2026 04:16:32 -0500",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]"
     },
     {
       "source": "SANS Internet Storm Center",
@@ -127,30 +127,30 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "published": "Wed, 30 Dec 2026 08:08:42 +0530",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management "
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "published": "Wed, 30 Dec 2026 17:12:48 +0530",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat Labs, the malware can steal browser passwords, cryptocurren"
     },
     {
       "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "published": "Tue, 29 Dec 2026 21:41:48 +0530",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone "
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "published": "Wed, 30 Dec 2026 13:27:59 +0530",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is e"
     },
     {
       "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "published": "Tue, 29 Dec 2026 21:41:45 +0530",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued"
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "published": "Wed, 30 Dec 2026 10:48:45 +0530",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDeta"
     },
     {
       "source": "Azure Updates",
@@ -187,6 +187,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
+      "title": "How AI can help federal cyber defenders outpace adversaries",
+      "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+      "published": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "summary": "<p>Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services.</p>\n<p>The post <a href=\"https://cyberscoop.com/ai-federal-cyber-def"
+    },
+    {
+      "source": "CyberScoop",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
       "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
       "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
       "published": "Tue, 29 Dec 2026 17:37:06 +0000",
@@ -201,16 +211,6 @@
       "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
       "published": "Tue, 29 Dec 2026 17:34:19 +0000",
       "summary": "<p>As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data.</p>\n<p>The post <a href=\"https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/\">Following outc"
-    },
-    {
-      "source": "CyberScoop",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "Hackers breached Citrix’s cloud service for managing work devices",
-      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
-      "published": "Tue, 29 Dec 2026 15:34:59 +0000",
-      "summary": "<p>The company says customers should assume their stored credentials, keys, and certificates are compromised, and replace them.</p>\n<p>The post <a href=\"https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/\">Hackers breached Citrix’s cloud ser"
     },
     {
       "source": "Dark Reading",
@@ -247,30 +247,50 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-      "published": "Tue, 29 Dec 2026 17:58:28 +0000",
-      "summary": "<p>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.</p>\n<p>The post <a href=\"https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/\">Google Working to Identify Hacker Who Stole Gemini"
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "published": "Wed, 30 Dec 2026 09:06:43 +0000",
+      "summary": "<p>Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.</p>\n<p>The post <a href=\"https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/\">Oscar Health Data Breaches Impact 8.1 Million People<"
     },
     {
       "source": "SecurityWeek",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-      "published": "Tue, 29 Dec 2026 13:02:30 +0000",
-      "summary": "<p>James Blake is a British – one could say ‘very British’ – cybersecurity expert.</p>\n<p>The post <a href=\"https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/\">CISO Conversations: James Blake, CISO of CISOs</a> appeared first on <a href=\"https://www.securi"
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "published": "Wed, 30 Dec 2026 09:03:21 +0000",
+      "summary": "<p>Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information.</p>\n<p>The post <a href=\"https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/\">Wyoming Becomes Fourth Sta"
     },
     {
       "source": "SecurityWeek",
       "category": "News & awareness",
       "language": "EN",
       "priority": "Medium",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "published": "Tue, 29 Dec 2026 13:00:19 +0000",
-      "summary": "<p>A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.</p>\n<p>The post <a href=\"https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/\">Red Hat Investigating Ansible Galaxy"
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "published": "Wed, 30 Dec 2026 08:22:42 +0000",
+      "summary": "<p>The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/\">Critical ByteDance AI Agent Vulnerability Exploited in Attacks<"
+    },
+    {
+      "source": "The Record (Recorded Future News)",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Slovakia confirms cyberattack on government systems",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "published": "Wed, 30 Dec 2026 13:15:00 GMT",
+      "summary": "Slovakia’s Government Office —  a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack."
+    },
+    {
+      "source": "The Record (Recorded Future News)",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "published": "Wed, 30 Dec 2026 13:00:00 GMT",
+      "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research."
     },
     {
       "source": "The Record (Recorded Future News)",
@@ -281,26 +301,6 @@
       "url": "https://therecord.media/wyoming-state-government-cyberattacks",
       "published": "Tue, 29 Dec 2026 21:19:00 GMT",
       "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”"
-    },
-    {
-      "source": "The Record (Recorded Future News)",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-      "url": "https://therecord.media/playstation-privacy-policy-ai",
-      "published": "Tue, 29 Dec 2026 19:45:00 GMT",
-      "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence."
-    },
-    {
-      "source": "The Record (Recorded Future News)",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-      "url": "https://therecord.media/starlink-hack-vienna-students",
-      "published": "Tue, 29 Dec 2026 16:45:00 GMT",
-      "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX."
     },
     {
       "source": "CERT-FR - Alertes",
@@ -367,6 +367,16 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "High",
+      "title": "Stockage : Swarmfile partage des fichiers géants sans téléchargement",
+      "url": "https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement",
+      "published": "Wed, 30 Dec 2026 03:23:00 GMT",
+      "summary": "<p>Ne plus avoir besoin de télécharger un fichier vidéo entier de 200 Go quand il s’agit de n’en éditer que 30 secondes. C'est ce que promet <a href=\"https://swarmfile.com/\">Swarmfile</a>, le système de stockage collaboratif écrit par la startup britannique éponyme. Le logiciel, "
+    },
+    {
+      "source": "LeMagIT",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "High",
       "title": "Lorsque la réponse à incident est débordée, il faut un plan B",
       "url": "https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B",
       "published": "Tue, 29 Dec 2026 12:52:00 GMT",
@@ -383,14 +393,24 @@
       "summary": "<p>Un agent peut écrire une fonctionnalité, la tester et la déclarer prête. Encore faut-il savoir ce que ses tests ont prouvé. Du premier code suggéré au pilotage d’agents, les équipes de développement franchissent sept niveaux de maturité, chacun avec ses erreurs typiques et un "
     },
     {
-      "source": "LeMagIT",
+      "source": "Journal du Hacker",
       "category": "Media (FR)",
       "language": "FR",
-      "priority": "High",
-      "title": "Les éditeurs tiennent leurs prix, les ESN plient",
-      "url": "https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient",
-      "published": "Tue, 29 Dec 2026 09:16:00 GMT",
-      "summary": "<p>Le marché français du numérique devrait croître de 3,5&nbsp;% en 2026 pour atteindre 73,7&nbsp;milliards&nbsp;€. C’est ce qu’estime <a href=\"https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais\">l’Observatoire semestriel de Nume"
+      "priority": "Medium",
+      "title": "jOOQ avec Kotlin et PostgreSQL : du SQL vérifié à la compilation",
+      "url": "https://blog.nicolasgros.com/jooq-kotlin-postgresql",
+      "published": "Tue, 29 Dec 2026 12:13:00 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/ypbv3j/jooq_avec_kotlin_et_postgresql_du_sql_v\">Comments</a></p>"
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
+      "title": "13 h 30 pour patcher NemesIIS et PHP 8.6.1 - QDNLD #194",
+      "url": "https://go.itanea.fr/nl194",
+      "published": "Mon, 28 Dec 2026 23:59:07 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/mfrok4/13_h_30_pour_patcher_nemesiis_et_php_8_6_1\">Comments</a></p>"
     },
     {
       "source": "Journal du Hacker",
@@ -403,24 +423,24 @@
       "summary": "<p><a href=\"https://www.journalduhacker.net/s/7rphef/cl_gpg_sur_yubikey_rotation_hors_ligne\">Comments</a></p>"
     },
     {
-      "source": "Journal du Hacker",
+      "source": "Le Monde Informatique",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Side channel attack : comment une puce trahit ses secrets sans être piratée",
-      "url": "https://dunalis.fr/blog/side-channel-attack-canal-auxiliaire",
-      "published": "Sun, 27 Dec 2026 17:34:03 +0100",
-      "summary": "<p><a href=\"https://www.journalduhacker.net/s/iyxfrt/side_channel_attack_comment_une_puce\">Comments</a></p>"
+      "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+      "published": "Wed, 30 Dec 2026 11:53:13 GMT",
+      "summary": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes existants et réclame une publication rapide des décrets d'application de la loi qui transpose NIS 2. Le"
     },
     {
-      "source": "Journal du Hacker",
+      "source": "Le Monde Informatique",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "PHP2Shell, Log4Shell, ToolShell : c'est quoi, au fond, un « remote code execution » ?",
-      "url": "https://dunalis.fr/blog/remote-code-execution-rce-cest-quoi",
-      "published": "Sun, 27 Dec 2026 17:32:56 +0100",
-      "summary": "<p><a href=\"https://www.journalduhacker.net/s/hnaysl/php2shell_log4shell_toolshell_cest_quoi\">Comments</a></p>"
+      "title": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+      "published": "Wed, 30 Dec 2026 09:53:43 GMT",
+      "summary": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre. Les deux portails institutionnels ont été mis hors ligne après l’affichage d’un message revendiquant l’intrusion sous le pseudonyme 0xRuby."
     },
     {
       "source": "Le Monde Informatique",
@@ -433,54 +453,34 @@
       "summary": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification d’un salarié. Le fournisseur américain ne précise pas si les poids des deux modèles d’IA ont également été dérob"
     },
     {
-      "source": "Le Monde Informatique",
+      "source": "Next (next.ink)",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
-      "published": "Tue, 29 Dec 2026 14:56:49 GMT",
-      "summary": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage d'une plateforme documentaire externe."
-    },
-    {
-      "source": "Le Monde Informatique",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
-      "published": "Tue, 29 Dec 2026 14:45:00 GMT",
-      "summary": "Selon les chercheurs de Lava, l'exploitation d'une faille zero-day dans le processus d'importation des collections Ansible a exposé des identifiants AWS et des jetons d'accès GitHub. Les entreprises sont invitées à contrôler l'intégrité des composants téléchargés depuis le 7 déce"
+      "title": "Avec l’IA générative, une littérature scientifique envahie par les citations hallucinées",
+      "url": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/",
+      "published": "Wed, 30 Dec 2026 11:23:42 +0000",
+      "summary": "Alors que la recherche s’appuie sur les travaux préexistants, l’utilisation de l’IA générative crée parfois des citations de travaux qui n’ont jamais existé. Une étude portant sur 5,5 millions d’articles scientifiques publiés en 2025 a dénombré plus de 100 000 citations halluciné"
     },
     {
       "source": "Next (next.ink)",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
-      "url": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/",
-      "published": "Tue, 29 Dec 2026 16:24:57 +0000",
-      "summary": "Les salariés grévistes du datacenter OVHcloud de Gravelines et leurs représentants syndicaux se donnent rendez-vous le 4 janvier pour décider des suites à donner au mouvement, entré mardi dans son 20e jour de grève. Alors que les discussions sont au point mort, ils dénoncent l’at"
+      "title": "[MàJ] Comparatif géant d’une centaine d’IA pour coder en local : 29 petits modèles jusqu’à 5B",
+      "url": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
+      "published": "Wed, 30 Dec 2026 10:33:17 +0000",
+      "summary": "Next vous propose un comparatif géant d’une centaine de modèles d’IA génératives pour coder en local. Nous avons développé notre protocole maison, sur des exercices qui ne sont pas publiés sur Internet afin d’éviter la « triche ». Dans cette première partie, nous attaquons avec u"
     },
     {
       "source": "Next (next.ink)",
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
-      "title": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
-      "url": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/",
-      "published": "Tue, 29 Dec 2026 16:11:31 +0000",
-      "summary": "En pleine pénurie de mémoire vive, les puces du chinois CXMT ont de quoi intéresser les constructeurs occidentaux, à commencer par Apple. Le Pentagone vient justement de retirer le fabricant de sa liste noire. La mémoire vive du fabricant chinois CXMT (ChangXin Memory Technologie"
-    },
-    {
-      "source": "Next (next.ink)",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
-      "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-      "published": "Tue, 29 Dec 2026 15:25:11 +0000",
-      "summary": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se procurer des copies "
+      "title": "Une série d’arrestations décime les chefs présumés du groupe de pirates ShinyHunters",
+      "url": "https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/",
+      "published": "Wed, 30 Dec 2026 08:09:00 +0000",
+      "summary": "La récente inculpation, aux USA, de deux Normands d’une vingtaine d’années, n’est qu’un énième épisode de la saga ShinyHunters, ce groupe de pirates apparu en France en 2019, et qui n’a cessé depuis de s’étendre à l’international. Ces derniers mois, on a en effet découvert que so"
     },
     {
       "source": "Silicon.fr",
@@ -697,30 +697,30 @@
       "category": "Microsoft ecosystem",
       "language": "EN",
       "priority": "Medium",
-      "title": "[CrowdstrikeAuditEvents] - new connector (#16087)",
-      "url": "https://github.com/Azure/Azure-Sentinel/commit/88d63ba05778227acd0a1831b6aa5446ba3de892",
-      "published": "2026-12-29T18:06:46Z",
-      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">[CrowdstrikeAuditEvents] - new connector (#16087)\n\nCo-authored-by: Srikar Shastry <Srikar.Sistla@microsoft.com></pre>"
+      "title": "Merge pull request #15987 from samikroy/patch-74",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/9f62f6e3dd09f2e4203696772e5904300e3a101b",
+      "published": "2026-12-30T10:03:04Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #15987 from samikroy/patch-74\n\nGCP Compute Engine: add analytic rule for firewall rules open to the internet</pre>"
     },
     {
       "source": "Azure-Sentinel GitHub repo",
       "category": "Microsoft ecosystem",
       "language": "EN",
       "priority": "Medium",
-      "title": "Fixed Box CCF Add connection template validation (#16086)",
-      "url": "https://github.com/Azure/Azure-Sentinel/commit/475bff0a09e36cdb82c31e431d1e6605c9d9372c",
-      "published": "2026-12-29T17:37:39Z",
-      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Fixed Box CCF Add connection template validation (#16086)\n\nCo-authored-by: Bhagya lakshmi Kukula <v-bhk@microsoft.com></pre>"
+      "title": "Merge pull request #16080 from alon-karmona1/fix/mdc-coreazurebackup-…",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/c577a31079bd6450f5a113a53ac7325952c06f8f",
+      "published": "2026-12-30T09:41:36Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #16080 from alon-karmona1/fix/mdc-coreazurebackup-dependency-1229\n\n[Microsoft Defender for Cloud] Declare CoreAzureBackup dependency in backup deletion XDR detection</pre>"
     },
     {
       "source": "Azure-Sentinel GitHub repo",
       "category": "Microsoft ecosystem",
       "language": "EN",
       "priority": "Medium",
-      "title": "Merge pull request #16016 from Azure/v-sabiraj-azurefirewalldesc",
-      "url": "https://github.com/Azure/Azure-Sentinel/commit/21a2eb28c11d980c93560ffe847a2516fcc75332",
-      "published": "2026-12-29T09:45:23Z",
-      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #16016 from Azure/v-sabiraj-azurefirewalldesc\n\nUpdated workbook descriptions for Azure Firewall Workbooks</pre>"
+      "title": "Merge pull request #16067 from DakotaB75/fix/new-asn-query-period",
+      "url": "https://github.com/Azure/Azure-Sentinel/commit/54f730ac09137cc930cfb847bcc9385e3da236ee",
+      "published": "2026-12-30T05:55:34Z",
+      "summary": "<pre style=\"white-space: pre-wrap; width: 81ex;\">Merge pull request #16067 from DakotaB75/fix/new-asn-query-period\n\nPrivileged User Logon from new ASN: set queryPeriod to 14d to match the query</pre>"
     },
     {
       "source": "Tech Community - Defender for Cloud",
@@ -847,6 +847,16 @@
       "category": "Threat intel & research",
       "language": "EN",
       "priority": "Medium",
+      "title": "What is a data breach? Costs, causes and how to respond",
+      "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
+      "published": "Tue, 29 Dec 2026 10:08:44 +0000",
+      "summary": "A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization."
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
       "title": "AI needs security. Security needs AI.",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security/",
       "published": "Mon, 28 Dec 2026 09:38:15 +0000",
@@ -861,16 +871,6 @@
       "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
       "published": "Tue, 22 Dec 2026 09:51:35 +0000",
       "summary": "Your attack surface never stands still, and neither should your defenses."
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "category": "Threat intel & research",
-      "language": "EN",
-      "priority": "Medium",
-      "title": "AI, quantum computers and your encryption: What changed and what to do now",
-      "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
-      "published": "Mon, 21 Dec 2026 15:07:49 +0000",
-      "summary": "AI models found new cracks in the math behind encryption, governments told organizations to hurry, and big tech pulled its deadlines forward. Here is what happened, how worried you should be, and what to do about it."
     },
     {
       "source": "Huntress Blog",
@@ -901,6 +901,36 @@
       "url": "https://www.huntress.com/blog/data-breach-statistics",
       "published": "2026-12-28T17:00:00Z",
       "summary": "Wondering what attackers target most? Explore key data breach statistics, real cleanup costs, and practical steps you can take to keep your business safe."
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "published": "Mon, 28 Dec 2026 11:00:16 +0000",
+      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA."
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "published": "Thu, 24 Dec 2026 08:00:08 +0000",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into."
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "published": "Wed, 23 Dec 2026 10:00:34 +0000",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses."
     },
     {
       "source": "Wiz Research",
