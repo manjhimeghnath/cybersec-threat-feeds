@@ -1,26 +1,26 @@
 <!-- FEED:START -->
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-30 13:26 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-30 23:47 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `EN` | 🔴 High | [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
 | `EN` | 🔴 High | [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
 | `EN` | 🔴 High | [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
-| `EN` | 🔴 High | [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
-| `EN` | 🔴 High | [CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability (Validator Nu.Validator)](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | CISA Known Exploited Vulnerabilities |
-| `EN` | 🔴 High | [CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (pluginsGLPI GenericObject)](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | CISA Known Exploited Vulnerabilities |
+| `EN` | 🔴 High | [CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (Trellix Trellix HX Console)](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | CISA Known Exploited Vulnerabilities |
+| `EN` | 🔴 High | [CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability (Broadcom VMware vCenter)](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | CISA Known Exploited Vulnerabilities |
 
 ### ![Microsoft ecosystem](https://img.shields.io/badge/Microsoft%20ecosystem-0284C7?style=for-the-badge&labelColor=0F172A)
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `EN` | 🔴 High | [Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks](https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/) | Microsoft Security Blog |
 | `EN` | 🔴 High | [Behind the prompts: What agentic attackers’ own conversations reveal](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/) | Microsoft Security Blog |
 | `EN` | 🔴 High | [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) | Microsoft Security Blog |
-| `EN` | 🔴 High | [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/) | Microsoft Security Blog |
 | `EN` | 🟠 Medium | [[Launched] Generally Available: IPv6 support for Application Gateway WAF](https://azure.microsoft.com/updates?id=573861) | Azure Updates |
 | `EN` | 🟠 Medium | [[In preview] Public Preview: One click upgrade to Hyperscale](https://azure.microsoft.com/updates?id=583246) | Azure Updates |
 
@@ -31,18 +31,18 @@
 | `EN` | 🔴 High | [Pour one out for our incident response friends](https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/) | Cisco Talos |
 | `EN` | 🔴 High | [Bridging PR and cyber research with Blake Thompson Heuer](https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/) | Cisco Talos |
 | `EN` | 🔴 High | [Microsoft Releases Update to Address CVE-2026-105519](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/) | Cisco Talos |
+| `EN` | 🔴 High | [Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails](https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/) | Palo Alto Unit 42 |
 | `EN` | 🔴 High | [Abuse With RMMs: The Needle in a Haystack](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) | Palo Alto Unit 42 |
-| `EN` | 🔴 High | [2026 Wrapped: Unit 42 Insights Edition](https://unit42.paloaltonetworks.com/2026-insights-wrapped/) | Palo Alto Unit 42 |
 
 ### ![News & awareness](https://img.shields.io/badge/News%20%26%20awareness-0F766E?style=for-the-badge&labelColor=1E293B)
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
-| `EN` | 🔴 High | [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/) | BleepingComputer |
-| `EN` | 🔴 High | [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/) | BleepingComputer |
-| `EN` | 🔴 High | [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/) | BleepingComputer |
+| `EN` | 🔴 High | [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/) | BleepingComputer |
+| `EN` | 🔴 High | [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) | BleepingComputer |
+| `EN` | 🔴 High | [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/) | BleepingComputer |
+| `EN` | 🔴 High | [People Remember how you Make them Feel, (Wed, Dec 30th)](https://isc.sans.edu/diary/rss/33662) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33660) | SANS Internet Storm Center |
-| `EN` | 🔴 High | [Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33658) | SANS Internet Storm Center |
 
 ### ![Institutions (FR)](https://img.shields.io/badge/Institutions%20(FR)-1E3A8A?style=for-the-badge&labelColor=0F172A)
 
@@ -58,9 +58,9 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
-| `FR` | 🔴 High | [Stockage : Swarmfile partage des fichiers géants sans téléchargement](https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement) | LeMagIT |
-| `FR` | 🔴 High | [Lorsque la réponse à incident est débordée, il faut un plan B](https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B) | LeMagIT |
-| `FR` | 🔴 High | [Développer avec des agents d’IA : sept niveaux de maturité](https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite) | LeMagIT |
+| `FR` | 🔴 High | [Intégration : Boomi tente de s’adapter à l’IA souveraine et locale](https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale) | LeMagIT |
+| `FR` | 🔴 High | [Storage 43 : face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA](https://www.lemagit.fr/actualites/366656179/Storage-43-Face-a-la-penurie-de-NAND-le-secteur-du-stockage-se-reoriente-vers-les-outils-dIA) | LeMagIT |
+| `FR` | 🔴 High | [Storage 43 – Le stockage devient une usine de préparation des données pour l’IA](https://www.lemagit.fr/ezine/STORAGE/Storage-43-Le-stockage-devient-une-usine-de-preparation-des-donnees-pour-lIA) | LeMagIT |
 | `FR` | 🟠 Medium | [jOOQ avec Kotlin et PostgreSQL : du SQL vérifié à la compilation](https://blog.nicolasgros.com/jooq-kotlin-postgresql) | Journal du Hacker |
 | `FR` | 🟠 Medium | [13 h 30 pour patcher NemesIIS et PHP 8.6.1 - QDNLD #194](https://go.itanea.fr/nl194) | Journal du Hacker |
 
