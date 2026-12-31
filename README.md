@@ -1,7 +1,7 @@
 <!-- FEED:START -->
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-31 04:26 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-31 13:42 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
@@ -38,11 +38,11 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `EN` | 🔴 High | [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/) | BleepingComputer |
 | `EN` | 🔴 High | [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/) | BleepingComputer |
 | `EN` | 🔴 High | [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) | BleepingComputer |
-| `EN` | 🔴 High | [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/) | BleepingComputer |
+| `EN` | 🔴 High | [SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)](https://isc.sans.edu/diary/rss/33664) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [People Remember how you Make them Feel, (Wed, Dec 30th)](https://isc.sans.edu/diary/rss/33662) | SANS Internet Storm Center |
-| `EN` | 🔴 High | [ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33660) | SANS Internet Storm Center |
 
 ### ![Institutions (FR)](https://img.shields.io/badge/Institutions%20(FR)-1E3A8A?style=for-the-badge&labelColor=0F172A)
 
@@ -58,11 +58,11 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
-| `FR` | 🔴 High | [Intégration : Boomi tente de s’adapter à l’IA souveraine et locale](https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale) | LeMagIT |
-| `FR` | 🔴 High | [Storage 43 : face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA](https://www.lemagit.fr/actualites/366656179/Storage-43-Face-a-la-penurie-de-NAND-le-secteur-du-stockage-se-reoriente-vers-les-outils-dIA) | LeMagIT |
-| `FR` | 🔴 High | [Storage 43 – Le stockage devient une usine de préparation des données pour l’IA](https://www.lemagit.fr/ezine/STORAGE/Storage-43-Le-stockage-devient-une-usine-de-preparation-des-donnees-pour-lIA) | LeMagIT |
-| `FR` | 🟠 Medium | [jOOQ avec Kotlin et PostgreSQL : du SQL vérifié à la compilation](https://blog.nicolasgros.com/jooq-kotlin-postgresql) | Journal du Hacker |
-| `FR` | 🟠 Medium | [13 h 30 pour patcher NemesIIS et PHP 8.6.1 - QDNLD #194](https://go.itanea.fr/nl194) | Journal du Hacker |
+| `FR` | 🔴 High | [Puces IA : Broadcom et OCI s’adonnent aussi aux financements circulaires](https://www.lemagit.fr/actualites/366656031/Puces-AI-Broadcom-et-OCI-sadonnent-aussi-aux-financements-circulaires) | LeMagIT |
+| `FR` | 🔴 High | [Stockage : le Fibre Channel se met au RDMA pour rester dans la course](https://www.lemagit.fr/actualites/366656180/Stockage-le-Fibre-Channel-se-met-au-RDMA-pour-rester-dans-la-course) | LeMagIT |
+| `FR` | 🔴 High | [Intégration : Boomi tente de s’adapter à l’IA souveraine et locale](https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale) | LeMagIT |
+| `FR` | 🟠 Medium | [Fuite de données : le risque d'un crédit à votre nom](https://ostraca.fr/blog/fuite-de-donnees-risque-credit-a-votre-nom/) | Journal du Hacker |
+| `FR` | 🟠 Medium | [Human Coders News #793 · 12 news partagées par la communauté](https://news.humancoders.com/newsletter/793) | Journal du Hacker |
 
 ### ![Vendor research (FR)](https://img.shields.io/badge/Vendor%20research%20(FR)-3730A3?style=for-the-badge&labelColor=0F172A)
 
