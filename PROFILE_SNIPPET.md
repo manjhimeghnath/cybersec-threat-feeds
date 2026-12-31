@@ -1,25 +1,25 @@
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2026-12-31 13:42 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2026-12-31 22:58 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `EN` | 🔴 High | [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog) | CISA Cybersecurity Advisories |
 | `EN` | 🔴 High | [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
 | `EN` | 🔴 High | [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
-| `EN` | 🔴 High | [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog) | CISA Cybersecurity Advisories |
+| `EN` | 🔴 High | [CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (Halo Service Solutions HaloPSA)](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | CISA Known Exploited Vulnerabilities |
 | `EN` | 🔴 High | [CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (Trellix Trellix HX Console)](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | CISA Known Exploited Vulnerabilities |
-| `EN` | 🔴 High | [CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability (Broadcom VMware vCenter)](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | CISA Known Exploited Vulnerabilities |
 
 ### ![Microsoft ecosystem](https://img.shields.io/badge/Microsoft%20ecosystem-0284C7?style=for-the-badge&labelColor=0F172A)
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
+| `EN` | 🔴 High | [Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/) | Microsoft Security Blog |
 | `EN` | 🔴 High | [Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks](https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/) | Microsoft Security Blog |
 | `EN` | 🔴 High | [Behind the prompts: What agentic attackers’ own conversations reveal](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/) | Microsoft Security Blog |
-| `EN` | 🔴 High | [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) | Microsoft Security Blog |
 | `EN` | 🟠 Medium | [[Launched] Generally Available: IPv6 support for Application Gateway WAF](https://azure.microsoft.com/updates?id=573861) | Azure Updates |
 | `EN` | 🟠 Medium | [[In preview] Public Preview: One click upgrade to Hyperscale](https://azure.microsoft.com/updates?id=583246) | Azure Updates |
 
@@ -30,16 +30,16 @@
 | `EN` | 🔴 High | [Pour one out for our incident response friends](https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/) | Cisco Talos |
 | `EN` | 🔴 High | [Bridging PR and cyber research with Blake Thompson Heuer](https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/) | Cisco Talos |
 | `EN` | 🔴 High | [Microsoft Releases Update to Address CVE-2026-105519](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/) | Cisco Talos |
+| `EN` | 🔴 High | [Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns](https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/) | Palo Alto Unit 42 |
 | `EN` | 🔴 High | [Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails](https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/) | Palo Alto Unit 42 |
-| `EN` | 🔴 High | [Abuse With RMMs: The Needle in a Haystack](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) | Palo Alto Unit 42 |
 
 ### ![News & awareness](https://img.shields.io/badge/News%20%26%20awareness-0F766E?style=for-the-badge&labelColor=1E293B)
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
-| `EN` | 🔴 High | [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/) | BleepingComputer |
-| `EN` | 🔴 High | [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/) | BleepingComputer |
-| `EN` | 🔴 High | [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) | BleepingComputer |
+| `EN` | 🔴 High | [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/) | BleepingComputer |
+| `EN` | 🔴 High | [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/) | BleepingComputer |
+| `EN` | 🔴 High | [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/) | BleepingComputer |
 | `EN` | 🔴 High | [SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)](https://isc.sans.edu/diary/rss/33664) | SANS Internet Storm Center |
 | `EN` | 🔴 High | [People Remember how you Make them Feel, (Wed, Dec 30th)](https://isc.sans.edu/diary/rss/33662) | SANS Internet Storm Center |
 
@@ -57,11 +57,11 @@
 
 | Lang | Priority | Headline | Source |
 | :---: | :---: | :--- | :--- |
-| `FR` | 🔴 High | [Puces IA : Broadcom et OCI s’adonnent aussi aux financements circulaires](https://www.lemagit.fr/actualites/366656031/Puces-AI-Broadcom-et-OCI-sadonnent-aussi-aux-financements-circulaires) | LeMagIT |
-| `FR` | 🔴 High | [Stockage : le Fibre Channel se met au RDMA pour rester dans la course](https://www.lemagit.fr/actualites/366656180/Stockage-le-Fibre-Channel-se-met-au-RDMA-pour-rester-dans-la-course) | LeMagIT |
-| `FR` | 🔴 High | [Intégration : Boomi tente de s’adapter à l’IA souveraine et locale](https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale) | LeMagIT |
+| `FR` | 🔴 High | [Agents IA en production : les trois grandes erreurs à éviter, selon OpenAI](https://www.lemagit.fr/conseil/Agents-IA-en-production-les-trois-grandes-erreurs-a-eviter-selon-OpenAI) | LeMagIT |
+| `FR` | 🔴 High | [Cybersécurité : comment l’IA a changé la donne en 2026](https://www.lemagit.fr/essentialguide/Cybersecurite-comment-lIA-a-change-la-donne-en-2026) | LeMagIT |
+| `FR` | 🔴 High | [Salaires : combien a rapporté l’IA en 2026 ?](https://www.lemagit.fr/actualites/366656252/Salaires-combien-a-rapporte-lIA-en-2026) | LeMagIT |
+| `FR` | 🟠 Medium | [Rétrospective 2026 : mon homelab, un an plus tard](https://badraxas.com/retrospective-2026-mon-homelab-un-an-plus-tard/) | Journal du Hacker |
 | `FR` | 🟠 Medium | [Fuite de données : le risque d'un crédit à votre nom](https://ostraca.fr/blog/fuite-de-donnees-risque-credit-a-votre-nom/) | Journal du Hacker |
-| `FR` | 🟠 Medium | [Human Coders News #793 · 12 news partagées par la communauté](https://news.humancoders.com/newsletter/793) | Journal du Hacker |
 
 ### ![Vendor research (FR)](https://img.shields.io/badge/Vendor%20research%20(FR)-3730A3?style=for-the-badge&labelColor=0F172A)
 
