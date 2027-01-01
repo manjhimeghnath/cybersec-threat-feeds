@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T14:14:03.614403+00:00",
-  "count": 137,
+  "updated_at": "2027-01-01T23:01:59.607638+00:00",
+  "count": 140,
   "items": [
     {
       "source": "CISA Cybersecurity Advisories",
@@ -397,6 +397,16 @@
       "category": "Media (FR)",
       "language": "FR",
       "priority": "Medium",
+      "title": "Veille 89 - 25 actus qu'il ne fallait pas rater cette semaine",
+      "url": "https://www.camilleroux.com/faille-glibc-root-linux-llm-asm-veille-89/",
+      "published": "Fri, 01 Jan 2027 15:59:00 +0100",
+      "summary": "<p><a href=\"https://www.journalduhacker.net/s/ehbo6c/veille_89_25_actus_quil_ne_fallait_pas\">Comments</a></p>"
+    },
+    {
+      "source": "Journal du Hacker",
+      "category": "Media (FR)",
+      "language": "FR",
+      "priority": "Medium",
       "title": "Rétrospective 2026 : mon homelab, un an plus tard",
       "url": "https://badraxas.com/retrospective-2026-mon-homelab-un-an-plus-tard/",
       "published": "Thu, 31 Dec 2026 17:41:21 +0100",
@@ -411,16 +421,6 @@
       "url": "https://ostraca.fr/blog/fuite-de-donnees-risque-credit-a-votre-nom/",
       "published": "Thu, 31 Dec 2026 13:04:12 +0100",
       "summary": "<p><a href=\"https://www.journalduhacker.net/s/uujxw4/fuite_de_donn_es_le_risque_dun_cr_dit_votre\">Comments</a></p>"
-    },
-    {
-      "source": "Journal du Hacker",
-      "category": "Media (FR)",
-      "language": "FR",
-      "priority": "Medium",
-      "title": "Human Coders News #793 · 12 news partagées par la communauté",
-      "url": "https://news.humancoders.com/newsletter/793",
-      "published": "Thu, 31 Dec 2026 11:24:48 +0100",
-      "summary": "<p><a href=\"https://www.journalduhacker.net/s/cooazq/human_coders_news_793_12_news_partag_es_par\">Comments</a></p>"
     },
     {
       "source": "Le Monde Informatique",
@@ -571,6 +571,36 @@
       "url": "https://entra.news/p/entra-news-180-this-week-in-microsoft",
       "published": "Sun, 20 Dec 2026 23:02:51 GMT",
       "summary": "👋 Hi, Merill and Joshua here with this week’s roundup of the latest news on Microsoft Entra from around the globe 🌍."
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Microsoft Defender: From 30 to 90 Days of Included Data Retention with ISOC",
+      "url": "https://jeffreyappel.nl/microsoft-defender-from-30-to-90-days-of-included-data-retention-with-isoc/",
+      "published": "Mon, 30 Nov 2026 19:57:36 +0000",
+      "summary": "<p>Microsoft has quietly made one of the most useful changes to Defender XDR in a long time: 90 days of Advanced Hunting data retention, included in your existing eligible license. TL;DR: Microsoft is extending included Defender XDR data retention from...</p>\n<p>Het bericht <a hr"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Defender Monthly News – November 2026",
+      "url": "https://jeffreyappel.nl/defender-monthly-news-november-2026/",
+      "published": "Wed, 25 Nov 2026 12:14:34 +0000",
+      "summary": "<p>Ignite 2026 just changed where your SOC lives. Sentinel customers can now opt in to ISOC in Microsoft Defender. Microsoft Perception is generally available, with AI agents that triage, investigate and write detections for you. And Sentinel in the Azure...</p>\n<p>Het bericht <a"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "CIS Benchmark Auditing in Microsoft Intune Explained",
+      "url": "https://jeffreyappel.nl/cis-benchmark-auditing-in-microsoft-intune-explained/",
+      "published": "Tue, 24 Nov 2026 11:13:51 +0000",
+      "summary": "<p>Intune shows a policy as applied. But does the device actually meet the CIS benchmark? Until now, Intune couldn’t answer that question on its own. That changes with the CIS Microsoft Intune for Windows 11 Benchmark (Audit Only) baseline. It...</p>\n<p>Het bericht <a href=\"https"
     },
     {
       "source": "Tech Community - Defender XDR",
@@ -967,6 +997,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "Low",
+      "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+      "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+      "published": "2027-01-01T22:01:41Z",
+      "summary": "<p><a href=\"https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/\">Interesting</a> article.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.</p>\n<p><a href=\"https://"
+    },
+    {
+      "source": "Schneier on Security",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "Low",
       "title": "Dutch Court Bans Meta Smart Glasses",
       "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
       "published": "2026-12-31T17:03:09Z",
@@ -981,16 +1021,6 @@
       "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
       "published": "2026-12-29T12:04:28Z",
       "summary": "<p>I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse.</p>\n<p>Peter Gutmann wrote a <a href=\"ht"
-    },
-    {
-      "source": "Schneier on Security",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "Low",
-      "title": "Backdoor in Debian Linux",
-      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-      "published": "2026-12-28T12:03:41Z",
-      "summary": "<p>Google just discovered a <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">backdoor</a> in Debian Linux:</p>\n<blockquote><p>During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows "
     },
     {
       "source": "Risky Business",

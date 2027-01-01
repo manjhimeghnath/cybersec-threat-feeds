@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE%20THREAT%20%26%20CYBER%20BREACH%20FEED-0F766E?style=for-the-badge&labelColor=0F172A" alt="Live Threat Feed" />
-  <p><sub>Last updated automatically: <b>2027-01-01 14:14 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
+  <p><sub>Last updated automatically: <b>2027-01-01 23:01 UTC</b> &bull; Bilingual EN / FR &bull; Curated via GitHub Actions</sub></p>
 </div>
 
 ### ![Government & standards](https://img.shields.io/badge/Government%20%26%20standards-0F172A?style=for-the-badge&labelColor=0F766E)
@@ -60,8 +60,8 @@
 | `FR` | 🔴 High | [Agents IA en production : les trois grandes erreurs à éviter, selon OpenAI](https://www.lemagit.fr/conseil/Agents-IA-en-production-les-trois-grandes-erreurs-a-eviter-selon-OpenAI) | LeMagIT |
 | `FR` | 🔴 High | [Cybersécurité : comment l’IA a changé la donne en 2026](https://www.lemagit.fr/essentialguide/Cybersecurite-comment-lIA-a-change-la-donne-en-2026) | LeMagIT |
 | `FR` | 🔴 High | [Salaires : combien a rapporté l’IA en 2026 ?](https://www.lemagit.fr/actualites/366656252/Salaires-combien-a-rapporte-lIA-en-2026) | LeMagIT |
+| `FR` | 🟠 Medium | [Veille 89 - 25 actus qu'il ne fallait pas rater cette semaine](https://www.camilleroux.com/faille-glibc-root-linux-llm-asm-veille-89/) | Journal du Hacker |
 | `FR` | 🟠 Medium | [Rétrospective 2026 : mon homelab, un an plus tard](https://badraxas.com/retrospective-2026-mon-homelab-un-an-plus-tard/) | Journal du Hacker |
-| `FR` | 🟠 Medium | [Fuite de données : le risque d'un crédit à votre nom](https://ostraca.fr/blog/fuite-de-donnees-risque-credit-a-votre-nom/) | Journal du Hacker |
 
 ### ![Vendor research (FR)](https://img.shields.io/badge/Vendor%20research%20(FR)-3730A3?style=for-the-badge&labelColor=0F172A)
 
