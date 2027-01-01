@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T11:35:05.459927+00:00",
-  "count": 140,
+  "updated_at": "2027-01-01T14:14:03.614403+00:00",
+  "count": 137,
   "items": [
     {
       "source": "CISA Cybersecurity Advisories",
@@ -67,6 +67,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "published": "Fri, 01 Jan 2027 08:31:39 -0500",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
       "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "published": "Thu, 31 Dec 2026 15:56:54 -0500",
@@ -83,14 +93,14 @@
       "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]"
     },
     {
-      "source": "BleepingComputer",
+      "source": "SANS Internet Storm Center",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "published": "Thu, 31 Dec 2026 10:49:47 -0500",
-      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]"
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "published": "Fri, 01 Jan 2027 13:20:57 GMT",
+      "summary": "Introduction\r"
     },
     {
       "source": "SANS Internet Storm Center",
@@ -113,14 +123,24 @@
       "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!\r"
     },
     {
-      "source": "SANS Internet Storm Center",
+      "source": "The Hacker News",
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
-      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33660",
-      "published": "Tue, 29 Dec 2026 15:39:31 GMT",
-      "summary": ""
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "published": "Fri, 01 Jan 2027 17:00:00 +0530",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetrati"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "published": "Fri, 01 Jan 2027 16:50:28 +0530",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious"
     },
     {
       "source": "The Hacker News",
@@ -131,26 +151,6 @@
       "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "published": "Fri, 01 Jan 2027 16:02:44 +0530",
       "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.\n\n\"We recently discovered that we unintentionally sent "
-    },
-    {
-      "source": "The Hacker News",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "published": "Fri, 01 Jan 2027 12:32:29 +0530",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.\n\n\"Attackers exploited a cross-tenant authorization vulnerability in Foxi"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "published": "Fri, 01 Jan 2027 12:24:38 +0530",
-      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.\n\nThe company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing"
     },
     {
       "source": "Azure Updates",
@@ -571,36 +571,6 @@
       "url": "https://entra.news/p/entra-news-180-this-week-in-microsoft",
       "published": "Sun, 20 Dec 2026 23:02:51 GMT",
       "summary": "👋 Hi, Merill and Joshua here with this week’s roundup of the latest news on Microsoft Entra from around the globe 🌍."
-    },
-    {
-      "source": "Jeffrey Appel",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "High",
-      "title": "Microsoft Defender: From 30 to 90 Days of Included Data Retention with ISOC",
-      "url": "https://jeffreyappel.nl/microsoft-defender-from-30-to-90-days-of-included-data-retention-with-isoc/",
-      "published": "Mon, 30 Nov 2026 19:57:36 +0000",
-      "summary": "<p>Microsoft has quietly made one of the most useful changes to Defender XDR in a long time: 90 days of Advanced Hunting data retention, included in your existing eligible license. TL;DR: Microsoft is extending included Defender XDR data retention from...</p>\n<p>Het bericht <a hr"
-    },
-    {
-      "source": "Jeffrey Appel",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "High",
-      "title": "Defender Monthly News – November 2026",
-      "url": "https://jeffreyappel.nl/defender-monthly-news-november-2026/",
-      "published": "Wed, 25 Nov 2026 12:14:34 +0000",
-      "summary": "<p>Ignite 2026 just changed where your SOC lives. Sentinel customers can now opt in to ISOC in Microsoft Defender. Microsoft Perception is generally available, with AI agents that triage, investigate and write detections for you. And Sentinel in the Azure...</p>\n<p>Het bericht <a"
-    },
-    {
-      "source": "Jeffrey Appel",
-      "category": "Microsoft ecosystem",
-      "language": "EN",
-      "priority": "High",
-      "title": "CIS Benchmark Auditing in Microsoft Intune Explained",
-      "url": "https://jeffreyappel.nl/cis-benchmark-auditing-in-microsoft-intune-explained/",
-      "published": "Tue, 24 Nov 2026 11:13:51 +0000",
-      "summary": "<p>Intune shows a policy as applied. But does the device actually meet the CIS benchmark? Until now, Intune couldn’t answer that question on its own. That changes with the CIS Microsoft Intune for Windows 11 Benchmark (Audit Only) baseline. It...</p>\n<p>Het bericht <a href=\"https"
     },
     {
       "source": "Tech Community - Defender XDR",
