@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:58:39.294573+00:00",
+  "updated_at": "2027-01-01T04:43:02.835537+00:00",
   "count": 140,
   "items": [
     {
@@ -127,6 +127,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "published": "Fri, 01 Jan 2027 07:33:26 +0530",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "published": "Thu, 31 Dec 2026 20:47:26 +0530",
@@ -141,16 +151,6 @@
       "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "published": "Thu, 31 Dec 2026 17:24:01 +0530",
       "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware of a potential security issue that could allow a threat actor to compromise "
-    },
-    {
-      "source": "The Hacker News",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "published": "Thu, 31 Dec 2026 14:21:31 +0530",
-      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar w"
     },
     {
       "source": "Azure Updates",
