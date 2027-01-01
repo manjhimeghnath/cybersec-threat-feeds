@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T11:25:08.600853+00:00",
-  "count": 134,
+  "updated_at": "2027-01-01T11:35:05.459927+00:00",
+  "count": 140,
   "items": [
     {
       "source": "CISA Cybersecurity Advisories",
@@ -573,6 +573,36 @@
       "summary": "👋 Hi, Merill and Joshua here with this week’s roundup of the latest news on Microsoft Entra from around the globe 🌍."
     },
     {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Microsoft Defender: From 30 to 90 Days of Included Data Retention with ISOC",
+      "url": "https://jeffreyappel.nl/microsoft-defender-from-30-to-90-days-of-included-data-retention-with-isoc/",
+      "published": "Mon, 30 Nov 2026 19:57:36 +0000",
+      "summary": "<p>Microsoft has quietly made one of the most useful changes to Defender XDR in a long time: 90 days of Advanced Hunting data retention, included in your existing eligible license. TL;DR: Microsoft is extending included Defender XDR data retention from...</p>\n<p>Het bericht <a hr"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "Defender Monthly News – November 2026",
+      "url": "https://jeffreyappel.nl/defender-monthly-news-november-2026/",
+      "published": "Wed, 25 Nov 2026 12:14:34 +0000",
+      "summary": "<p>Ignite 2026 just changed where your SOC lives. Sentinel customers can now opt in to ISOC in Microsoft Defender. Microsoft Perception is generally available, with AI agents that triage, investigate and write detections for you. And Sentinel in the Azure...</p>\n<p>Het bericht <a"
+    },
+    {
+      "source": "Jeffrey Appel",
+      "category": "Microsoft ecosystem",
+      "language": "EN",
+      "priority": "High",
+      "title": "CIS Benchmark Auditing in Microsoft Intune Explained",
+      "url": "https://jeffreyappel.nl/cis-benchmark-auditing-in-microsoft-intune-explained/",
+      "published": "Tue, 24 Nov 2026 11:13:51 +0000",
+      "summary": "<p>Intune shows a policy as applied. But does the device actually meet the CIS benchmark? Until now, Intune couldn’t answer that question on its own. That changes with the CIS Microsoft Intune for Windows 11 Benchmark (Audit Only) baseline. It...</p>\n<p>Het bericht <a href=\"https"
+    },
+    {
       "source": "Tech Community - Defender XDR",
       "category": "Microsoft ecosystem",
       "language": "EN",
@@ -901,6 +931,36 @@
       "url": "https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
       "published": "2026-12-28T17:00:00Z",
       "summary": "Cookie hijacking lets attackers skip passwords and MFA with a stolen session cookie. Learn how these attacks work, the tools behind them, and how to stop them."
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "published": "Mon, 28 Dec 2026 11:00:16 +0000",
+      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA."
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "published": "Thu, 24 Dec 2026 08:00:08 +0000",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into."
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "Threat intel & research",
+      "language": "EN",
+      "priority": "Medium",
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "published": "Wed, 23 Dec 2026 10:00:34 +0000",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses."
     },
     {
       "source": "Wiz Research",
