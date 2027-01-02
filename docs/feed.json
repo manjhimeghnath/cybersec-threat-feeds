@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:01:59.607638+00:00",
+  "updated_at": "2027-01-02T04:09:25.507319+00:00",
   "count": 140,
   "items": [
     {
@@ -127,6 +127,16 @@
       "category": "News & awareness",
       "language": "EN",
       "priority": "High",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "published": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.\n\nThe exploit code has been codenamed d0wnp0ur, a reference to an exploit cha"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "News & awareness",
+      "language": "EN",
+      "priority": "High",
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "published": "Fri, 01 Jan 2027 17:00:00 +0530",
@@ -141,16 +151,6 @@
       "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
       "published": "Fri, 01 Jan 2027 16:50:28 +0530",
       "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "News & awareness",
-      "language": "EN",
-      "priority": "High",
-      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-      "published": "Fri, 01 Jan 2027 16:02:44 +0530",
-      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.\n\n\"We recently discovered that we unintentionally sent "
     },
     {
       "source": "Azure Updates",
